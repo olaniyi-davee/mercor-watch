@@ -5554,10 +5554,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-12T02:34:29Z",
-     4747
-    ],
-    [
      "2026-12-12T04:04:32Z",
      4745
     ],
@@ -5632,9 +5628,13 @@
     [
      "2026-12-13T01:13:24Z",
      4663
+    ],
+    [
+     "2026-12-13T03:00:08Z",
+     4659
     ]
    ],
-   "slots": 4663,
+   "slots": 4659,
    "slots_before": 4643,
    "title": "Retail Trader"
   },
@@ -6845,9 +6845,13 @@
     [
      "2026-12-04T17:23:28Z",
      29
+    ],
+    [
+     "2026-12-13T03:00:08Z",
+     30
     ]
    ],
-   "slots": 29,
+   "slots": 30,
    "title": "Radiologist"
   },
   "list_AAABoX8yFU3zRlBRS-lJBaPO": {
@@ -12277,10 +12281,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-12-11T03:31:00Z",
-     546
-    ],
-    [
      "2026-12-11T05:15:28Z",
      544
     ],
@@ -12355,9 +12355,13 @@
     [
      "2026-12-12T20:51:37Z",
      530
+    ],
+    [
+     "2026-12-13T03:00:08Z",
+     529
     ]
    ],
-   "slots": 530,
+   "slots": 529,
    "slots_before": 517,
    "title": "Architecture, Landscape & Interior / Trade Show Design (Must own MacBook)"
   },
