@@ -162,6 +162,7 @@
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABn4KNStkBMy2K25lN2ati",
    "location": "Remote",
+   "low_alerted": false,
    "misses": 0,
    "posted": "2026-07-21T02:42:06",
    "rate_freq": "hourly",
@@ -169,10 +170,6 @@
    "rate_min": 60.0,
    "reopen_count": 0,
    "slot_hist": [
-    [
-     "2026-11-14T17:03:34Z",
-     38
-    ],
     [
      "2026-11-15T01:31:53Z",
      36
@@ -248,20 +245,25 @@
     [
      "2026-12-11T22:45:24Z",
      14
+    ],
+    [
+     "2026-12-16T03:07:35Z",
+     23
     ]
    ],
-   "slots": 14,
+   "slots": 23,
+   "slots_before": 14,
    "title": "Sales and Marketing Expert"
   },
   "list_AAABn6TCgs826CBSyVRP6L2k": {
-   "active": true,
+   "active": false,
    "category": "Business Operations",
-   "closed_at": null,
+   "closed_at": "2026-12-16T03:07:35Z",
    "commitment": "hourly",
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABn6TCgs826CBSyVRP6L2k",
    "location": "Remote",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-07-27T18:07:19",
    "rate_freq": "hourly",
    "rate_max": 60.0,
@@ -595,14 +597,14 @@
    "title": "Disease-Area Clinician — Trial Endpoints & Prescribing"
   },
   "list_AAABn9G5kyvGTlH1jQZGvpVY": {
-   "active": true,
+   "active": false,
    "category": "Data Analysis",
-   "closed_at": null,
+   "closed_at": "2026-12-16T03:07:35Z",
    "commitment": "hourly",
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABn9G5kyvGTlH1jQZGvpVY",
    "location": "Remote",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-08-05T11:40:28",
    "rate_freq": "hourly",
    "rate_max": 120.0,
@@ -2258,14 +2260,14 @@
    "title": "Music Production Expert - French"
   },
   "list_AAABnzhzhwBMMeMWHlhEWL_h": {
-   "active": true,
+   "active": false,
    "category": "Language and Audio",
-   "closed_at": null,
+   "closed_at": "2026-12-16T03:07:35Z",
    "commitment": "task-based",
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABnzhzhwBMMeMWHlhEWL_h",
    "location": "Remote",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-07-06T17:22:03",
    "rate_freq": "per-task",
    "rate_max": 11.37,
@@ -2998,7 +3000,7 @@
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABoF6Jhh_gEMICBt9PQoR0",
    "location": "Remote",
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-09-01T19:54:26",
    "rate_freq": "hourly",
    "rate_max": 65.0,
@@ -5064,13 +5066,21 @@
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABoUYJgC6FFGQLBmRFJZvf",
    "location": "Remote",
+   "low_alerted": false,
    "misses": 0,
    "posted": "2026-10-16T18:46:30",
    "rate_freq": "hourly",
    "rate_max": 100.0,
    "rate_min": 70.0,
    "reopen_count": 0,
-   "slots": 48,
+   "slot_hist": [
+    [
+     "2026-12-16T03:07:35Z",
+     100
+    ]
+   ],
+   "slots": 100,
+   "slots_before": 48,
    "title": "Film & Video Craft Expert (Camera, VFX, Editing & Performance)"
   },
   "list_AAABoVBl9Qiee5DoU-hGapwb": {
@@ -5562,10 +5572,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-12T10:57:08Z",
-     4731
-    ],
-    [
      "2026-12-12T11:58:24Z",
      4725
     ],
@@ -5640,9 +5646,13 @@
     [
      "2026-12-15T07:34:43Z",
      4503
+    ],
+    [
+     "2026-12-16T03:07:35Z",
+     4430
     ]
    ],
-   "slots": 4503,
+   "slots": 4430,
    "slots_before": 4654,
    "title": "Retail Trader"
   },
@@ -6041,9 +6051,13 @@
     [
      "2026-11-27T09:14:18Z",
      28
+    ],
+    [
+     "2026-12-16T03:07:35Z",
+     29
     ]
    ],
-   "slots": 28,
+   "slots": 29,
    "title": "Nephrologist"
   },
   "list_AAABoWtwTAuXPK49ZE5BY6j1": {
@@ -7329,14 +7343,14 @@
    "title": "Open Source Maintainer / Core Contributor – Software Engineer"
   },
   "list_AAABoZQFI1_FwyFlEzJGgZW-": {
-   "active": true,
+   "active": false,
    "category": null,
-   "closed_at": null,
+   "closed_at": "2026-12-16T03:07:35Z",
    "commitment": "hourly",
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABoZQFI1_FwyFlEzJGgZW-",
    "location": "Remote",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-10-31T22:12:07",
    "rate_freq": "hourly",
    "rate_max": 180.0,
@@ -7382,14 +7396,14 @@
    "title": "Market Research & Insights Experts"
   },
   "list_AAABoa1GFaJczza3I9dJKalo": {
-   "active": true,
+   "active": false,
    "category": "Other Engineering",
-   "closed_at": null,
+   "closed_at": "2026-12-16T03:07:35Z",
    "commitment": "hourly",
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABoa1GFaJczza3I9dJKalo",
    "location": "Remote",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-11-05T19:53:34",
    "rate_freq": "hourly",
    "rate_max": 80.0,
@@ -7429,15 +7443,15 @@
    "title": "Civil Engineering Writer"
   },
   "list_AAABoa1JdtVScGh5y5ZBYqSo": {
-   "active": true,
+   "active": false,
    "category": "Other Engineering",
-   "closed_at": null,
+   "closed_at": "2026-12-16T03:07:35Z",
    "commitment": "hourly",
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABoa1JdtVScGh5y5ZBYqSo",
    "location": "Remote",
    "low_alerted": true,
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-11-05T19:57:15",
    "rate_freq": "hourly",
    "rate_max": 90.0,
@@ -7461,14 +7475,14 @@
    "title": "Civil Engineer Reviewer"
   },
   "list_AAABoa1Jif2oV4hlV79P_5YJ": {
-   "active": true,
+   "active": false,
    "category": "Other Engineering",
-   "closed_at": null,
+   "closed_at": "2026-12-16T03:07:35Z",
    "commitment": "hourly",
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABoa1Jif2oV4hlV79P_5YJ",
    "location": "Remote",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-11-05T19:57:20",
    "rate_freq": "hourly",
    "rate_max": 80.0,
@@ -7532,14 +7546,14 @@
    "title": "Electrical Engineering Writer"
   },
   "list_AAABoa1JnHFUNfFP2nVJtLt9": {
-   "active": true,
+   "active": false,
    "category": "Other Engineering",
-   "closed_at": null,
+   "closed_at": "2026-12-16T03:07:35Z",
    "commitment": "hourly",
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABoa1JnHFUNfFP2nVJtLt9",
    "location": "Remote",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-11-05T19:57:25",
    "rate_freq": "hourly",
    "rate_max": 90.0,
@@ -7563,14 +7577,14 @@
    "title": "Electrical Engineer Reviewer"
   },
   "list_AAABoa1Jr97bxLyOdZtG0bN2": {
-   "active": true,
+   "active": false,
    "category": "Other Engineering",
-   "closed_at": null,
+   "closed_at": "2026-12-16T03:07:35Z",
    "commitment": "hourly",
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABoa1Jr97bxLyOdZtG0bN2",
    "location": "Remote",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-11-05T19:57:30",
    "rate_freq": "hourly",
    "rate_max": 80.0,
@@ -7602,14 +7616,14 @@
    "title": "Mechanical Engineering Writer"
   },
   "list_AAABoa1JzxXUAzyb5dJAnooH": {
-   "active": true,
+   "active": false,
    "category": "Other Engineering",
-   "closed_at": null,
+   "closed_at": "2026-12-16T03:07:35Z",
    "commitment": "hourly",
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABoa1JzxXUAzyb5dJAnooH",
    "location": "Remote",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-11-05T19:57:38",
    "rate_freq": "hourly",
    "rate_max": 90.0,
@@ -7788,14 +7802,14 @@
    "title": "Lifestyle & Travel Concierge Expert"
   },
   "list_AAABoakxrPXaSjQJyZVELrab": {
-   "active": true,
+   "active": false,
    "category": null,
-   "closed_at": null,
+   "closed_at": "2026-12-16T03:07:35Z",
    "commitment": "hourly",
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABoakxrPXaSjQJyZVELrab",
    "location": "Remote",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-11-05T00:52:47",
    "rate_freq": "hourly",
    "rate_max": 90.0,
@@ -7805,14 +7819,14 @@
    "title": "Mechanical Engineering & Simulation Expert — Hephaestus"
   },
   "list_AAABoakydlDLb6-BB6tGOZK0": {
-   "active": true,
+   "active": false,
    "category": null,
-   "closed_at": null,
+   "closed_at": "2026-12-16T03:07:35Z",
    "commitment": "hourly",
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABoakydlDLb6-BB6tGOZK0",
    "location": "Remote",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-11-05T00:53:39",
    "rate_freq": "hourly",
    "rate_max": 90.0,
@@ -7822,14 +7836,14 @@
    "title": "Electrical Engineering & Simulation Expert — Hephaestus"
   },
   "list_AAABoakzFm6BA01wrmhBP7gf": {
-   "active": true,
+   "active": false,
    "category": null,
-   "closed_at": null,
+   "closed_at": "2026-12-16T03:07:35Z",
    "commitment": "hourly",
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABoakzFm6BA01wrmhBP7gf",
    "location": "Remote",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-11-05T00:54:20",
    "rate_freq": "hourly",
    "rate_max": 90.0,
@@ -7952,7 +7966,7 @@
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABocH7WsSchpN0-_lM7qeZ",
    "location": "Remote",
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-09T20:23:58",
    "rate_freq": "hourly",
    "rate_max": 85.0,
@@ -9407,10 +9421,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-11-18T04:50:44Z",
-     30
-    ],
-    [
      "2026-11-18T10:05:51Z",
      29
     ],
@@ -9485,9 +9495,13 @@
     [
      "2026-11-19T15:48:38Z",
      1
+    ],
+    [
+     "2026-12-16T03:07:35Z",
+     10
     ]
    ],
-   "slots": 11,
+   "slots": 10,
    "slots_before": 33,
    "title": "HR Expert"
   },
@@ -9783,10 +9797,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-11-17T19:39:29Z",
-     31
-    ],
-    [
      "2026-11-17T21:20:21Z",
      30
     ],
@@ -9861,9 +9871,13 @@
     [
      "2026-12-13T06:51:24Z",
      59
+    ],
+    [
+     "2026-12-16T03:07:35Z",
+     57
     ]
    ],
-   "slots": 59,
+   "slots": 57,
    "slots_before": 47,
    "title": "Investment Banking Expert"
   },
@@ -10471,7 +10485,7 @@
    "id": "list_AAABofcbjQ5LWHBvliVGDo0S",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-20T03:59:00",
    "rate_freq": "hourly",
    "rate_max": 140.0,
@@ -10572,7 +10586,7 @@
    "id": "list_AAABofcbjXJZRlgupLdGTpgP",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-20T03:59:00",
    "rate_freq": "hourly",
    "rate_max": 140.0,
@@ -10665,15 +10679,15 @@
    "title": "Audio & Music Production (Must own MacBook)"
   },
   "list_AAABofcbjc-ERYffi41N_LGL": {
-   "active": true,
+   "active": false,
    "category": "Software Engineering",
-   "closed_at": null,
+   "closed_at": "2026-12-16T03:07:35Z",
    "commitment": "hourly",
    "first_seen": "2026-12-04T17:23:28Z",
    "id": "list_AAABofcbjc-ERYffi41N_LGL",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-11-20T03:59:00",
    "rate_freq": "hourly",
    "rate_max": 140.0,
@@ -10774,7 +10788,7 @@
    "id": "list_AAABofcbjf0kkd8nl9lPk7_M",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-20T03:59:00",
    "rate_freq": "hourly",
    "rate_max": 140.0,
@@ -10875,7 +10889,7 @@
    "id": "list_AAABofcbjkdYncRWCDxIdJNr",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-20T03:59:00",
    "rate_freq": "hourly",
    "rate_max": 140.0,
@@ -10976,7 +10990,7 @@
    "id": "list_AAABofcbjm27drKp6eNLVJSx",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-20T03:59:00",
    "rate_freq": "hourly",
    "rate_max": 140.0,
@@ -11077,7 +11091,7 @@
    "id": "list_AAABofcbjmitKQUACNFDIrEv",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-20T03:59:00",
    "rate_freq": "hourly",
    "rate_max": 140.0,
@@ -11178,7 +11192,7 @@
    "id": "list_AAABofcbjnbKOW0Z6fBLnYxd",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-20T03:59:00",
    "rate_freq": "hourly",
    "rate_max": 140.0,
@@ -11279,7 +11293,7 @@
    "id": "list_AAABofcbjoSEjWGfDGRHbLrd",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-20T03:59:00",
    "rate_freq": "hourly",
    "rate_max": 140.0,
@@ -11380,7 +11394,7 @@
    "id": "list_AAABofcbjqcGs6bsQeZNdLm3",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-20T03:59:00",
    "rate_freq": "hourly",
    "rate_max": 140.0,
@@ -11481,7 +11495,7 @@
    "id": "list_AAABofcbjsKip_XMQKdBCreP",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-20T03:59:00",
    "rate_freq": "hourly",
    "rate_max": 140.0,
@@ -11582,7 +11596,7 @@
    "id": "list_AAABofcbjuntVWHUFgxC7bY2",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-20T03:59:00",
    "rate_freq": "hourly",
    "rate_max": 140.0,
@@ -11683,7 +11697,7 @@
    "id": "list_AAABofcbjupzaGdCqQVJCZcf",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-20T03:59:00",
    "rate_freq": "hourly",
    "rate_max": 140.0,
@@ -11784,7 +11798,7 @@
    "id": "list_AAABofcbjzd6DwS3GRRA0bcA",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-20T03:59:00",
    "rate_freq": "hourly",
    "rate_max": 140.0,
@@ -11885,7 +11899,7 @@
    "id": "list_AAABofcbkDgiIuoxe1ZAyZq4",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-20T03:59:01",
    "rate_freq": "hourly",
    "rate_max": 140.0,
@@ -11986,7 +12000,7 @@
    "id": "list_AAABofcbkKL5wpXzfAtOAKXF",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-20T03:59:01",
    "rate_freq": "hourly",
    "rate_max": 140.0,
@@ -12087,7 +12101,7 @@
    "id": "list_AAABofcib7nDRu3y2XdFEZNw",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-20T04:06:31",
    "rate_freq": "hourly",
    "rate_max": 140.0,
@@ -12188,7 +12202,7 @@
    "id": "list_AAABofciengQ5SgzKihAqqm3",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-20T04:06:34",
    "rate_freq": "hourly",
    "rate_max": 140.0,
@@ -12289,7 +12303,7 @@
    "id": "list_AAABofcigrTn7JN3rd9MdKRV",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-20T04:06:36",
    "rate_freq": "hourly",
    "rate_max": 140.0,
@@ -12398,10 +12412,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-05T16:39:29Z",
-     193
-    ],
-    [
      "2026-12-05T18:12:14Z",
      192
     ],
@@ -12476,9 +12486,13 @@
     [
      "2026-12-15T07:34:43Z",
      108
+    ],
+    [
+     "2026-12-16T03:07:35Z",
+     107
     ]
    ],
-   "slots": 108,
+   "slots": 107,
    "title": "Higher Education Experts"
   },
   "list_AAABog7vaaMr5nj4ulxCxpG4": {
@@ -12891,9 +12905,13 @@
     [
      "2026-12-13T04:45:35Z",
      187
+    ],
+    [
+     "2026-12-16T03:07:35Z",
+     188
     ]
    ],
-   "slots": 187,
+   "slots": 188,
    "title": "Data Science Experts"
   },
   "list_AAABohqflCeyCfOx2dlG4JP0": {
@@ -13127,14 +13145,14 @@
    "title": "Professional Video Editor"
   },
   "list_AAABojhC4wmMY7LH4qBA9JFT": {
-   "active": true,
+   "active": false,
    "category": null,
-   "closed_at": null,
+   "closed_at": "2026-12-16T03:07:35Z",
    "commitment": "hourly",
    "first_seen": "2026-12-04T17:23:28Z",
    "id": "list_AAABojhC4wmMY7LH4qBA9JFT",
    "location": "Remote",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-12-02T19:37:17",
    "rate_freq": "hourly",
    "rate_max": 100.0,
@@ -13885,14 +13903,14 @@
    "title": "Session Director - Dutch (Remote Voice Recording Sessions)"
   },
   "list_AAABomc136XnEXpAzENKCKfn": {
-   "active": true,
+   "active": false,
    "category": null,
-   "closed_at": null,
+   "closed_at": "2026-12-16T03:07:35Z",
    "commitment": "hourly",
    "first_seen": "2026-12-11T23:45:13Z",
    "id": "list_AAABomc136XnEXpAzENKCKfn",
    "location": "Remote",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-12-11T22:25:14",
    "rate_freq": "hourly",
    "rate_max": 180.0,
@@ -13917,6 +13935,108 @@
    "reopen_count": 0,
    "slots": 380,
    "title": "Parrhasius – Creative Professionals Survey"
+  },
+  "list_AAABonn38zdOmfyPN-ZOKYLO": {
+   "active": true,
+   "category": null,
+   "closed_at": null,
+   "commitment": "hourly",
+   "first_seen": "2026-12-16T03:07:35Z",
+   "id": "list_AAABonn38zdOmfyPN-ZOKYLO",
+   "location": "Remote",
+   "misses": 0,
+   "posted": "2026-12-15T13:50:23",
+   "rate_freq": "hourly",
+   "rate_max": 150.0,
+   "rate_min": 120.0,
+   "reopen_count": 0,
+   "slots": 5,
+   "title": "Legal Ethics Law Experts"
+  },
+  "list_AAABonn3arUknHlfMNNAebFV": {
+   "active": true,
+   "category": null,
+   "closed_at": null,
+   "commitment": "hourly",
+   "first_seen": "2026-12-16T03:07:35Z",
+   "id": "list_AAABonn3arUknHlfMNNAebFV",
+   "location": "Remote",
+   "misses": 0,
+   "posted": "2026-12-15T13:49:48",
+   "rate_freq": "hourly",
+   "rate_max": 185.0,
+   "rate_min": 140.0,
+   "reopen_count": 0,
+   "slots": 5,
+   "title": "Antitrust Law Experts"
+  },
+  "list_AAABonn3qyZ1CvPQ3s1P-4SA": {
+   "active": true,
+   "category": null,
+   "closed_at": null,
+   "commitment": "hourly",
+   "first_seen": "2026-12-16T03:07:35Z",
+   "id": "list_AAABonn3qyZ1CvPQ3s1P-4SA",
+   "location": "Remote",
+   "misses": 0,
+   "posted": "2026-12-15T13:50:04",
+   "rate_freq": "hourly",
+   "rate_max": 185.0,
+   "rate_min": 140.0,
+   "reopen_count": 0,
+   "slots": 5,
+   "title": "Commodities Trading Law Experts"
+  },
+  "list_AAABonn3zp1AtbZnZplIK5Sz": {
+   "active": true,
+   "category": null,
+   "closed_at": null,
+   "commitment": "hourly",
+   "first_seen": "2026-12-16T03:07:35Z",
+   "id": "list_AAABonn3zp1AtbZnZplIK5Sz",
+   "location": "Remote",
+   "misses": 0,
+   "posted": "2026-12-15T13:50:13",
+   "rate_freq": "hourly",
+   "rate_max": 175.0,
+   "rate_min": 130.0,
+   "reopen_count": 0,
+   "slots": 5,
+   "title": "Space Law Experts"
+  },
+  "list_AAABonn4GM14gbPYcZNNoIeC": {
+   "active": true,
+   "category": null,
+   "closed_at": null,
+   "commitment": "hourly",
+   "first_seen": "2026-12-16T03:07:35Z",
+   "id": "list_AAABonn4GM14gbPYcZNNoIeC",
+   "location": "Remote",
+   "misses": 0,
+   "posted": "2026-12-15T13:50:32",
+   "rate_freq": "hourly",
+   "rate_max": 150.0,
+   "rate_min": 115.0,
+   "reopen_count": 0,
+   "slots": 5,
+   "title": "Federal Indian Law Experts"
+  },
+  "list_AAABonn4Op3Yj3saeb9BIZGK": {
+   "active": true,
+   "category": null,
+   "closed_at": null,
+   "commitment": "hourly",
+   "first_seen": "2026-12-16T03:07:35Z",
+   "id": "list_AAABonn4Op3Yj3saeb9BIZGK",
+   "location": "Remote",
+   "misses": 0,
+   "posted": "2026-12-15T13:50:41",
+   "rate_freq": "hourly",
+   "rate_max": 140.0,
+   "rate_min": 110.0,
+   "reopen_count": 0,
+   "slots": 5,
+   "title": "Sports Law Experts"
   }
  }
 }
