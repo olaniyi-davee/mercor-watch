@@ -306,10 +306,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-11-18T21:07:00Z",
-     7896
-    ],
-    [
      "2026-11-19T03:30:05Z",
      7897
     ],
@@ -384,9 +380,13 @@
     [
      "2026-12-14T10:06:45Z",
      7921
+    ],
+    [
+     "2026-12-16T22:13:27Z",
+     7922
     ]
    ],
-   "slots": 7921,
+   "slots": 7922,
    "slots_before": 7914,
    "title": "Stanford Youth Study — US Parents & Kids (Age 9–13)"
   },
@@ -5572,10 +5572,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-12T13:00:01Z",
-     4732
-    ],
-    [
      "2026-12-12T14:24:20Z",
      4720
     ],
@@ -5650,9 +5646,13 @@
     [
      "2026-12-16T14:13:06Z",
      4287
+    ],
+    [
+     "2026-12-16T22:13:27Z",
+     4160
     ]
    ],
-   "slots": 4287,
+   "slots": 4160,
    "slots_before": 4654,
    "title": "Retail Trader"
   },
@@ -12412,10 +12412,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-05T18:12:14Z",
-     192
-    ],
-    [
      "2026-12-05T19:11:12Z",
      191
     ],
@@ -12490,9 +12486,13 @@
     [
      "2026-12-16T03:07:35Z",
      107
+    ],
+    [
+     "2026-12-16T22:13:27Z",
+     106
     ]
    ],
-   "slots": 107,
+   "slots": 106,
    "title": "Higher Education Experts"
   },
   "list_AAABog7vaaMr5nj4ulxCxpG4": {
@@ -13935,6 +13935,40 @@
    "reopen_count": 0,
    "slots": 380,
    "title": "Parrhasius – Creative Professionals Survey"
+  },
+  "list_AAABon-5TNXRH2Nu5vpKIp1P": {
+   "active": true,
+   "category": null,
+   "closed_at": null,
+   "commitment": "hourly",
+   "first_seen": "2026-12-16T22:13:27Z",
+   "id": "list_AAABon-5TNXRH2Nu5vpKIp1P",
+   "location": "Remote",
+   "misses": 0,
+   "posted": "2026-12-16T16:39:40",
+   "rate_freq": "hourly",
+   "rate_max": 150.0,
+   "rate_min": 110.0,
+   "reopen_count": 0,
+   "slots": 1,
+   "title": "National Data Center Policy Lead"
+  },
+  "list_AAABon-5bLyUuE5343lPfog1": {
+   "active": true,
+   "category": null,
+   "closed_at": null,
+   "commitment": "hourly",
+   "first_seen": "2026-12-16T22:13:27Z",
+   "id": "list_AAABon-5bLyUuE5343lPfog1",
+   "location": "Remote",
+   "misses": 0,
+   "posted": "2026-12-16T16:39:48",
+   "rate_freq": "hourly",
+   "rate_max": 110.0,
+   "rate_min": 75.0,
+   "reopen_count": 0,
+   "slots": 4,
+   "title": "Regional Data Center Siting & Permitting Expert"
   },
   "list_AAABonn38zdOmfyPN-ZOKYLO": {
    "active": true,
