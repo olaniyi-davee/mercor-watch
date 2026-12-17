@@ -5572,10 +5572,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-12T14:24:20Z",
-     4720
-    ],
-    [
      "2026-12-12T15:32:18Z",
      4704
     ],
@@ -5650,9 +5646,13 @@
     [
      "2026-12-16T22:13:27Z",
      4160
+    ],
+    [
+     "2026-12-17T02:29:30Z",
+     4121
     ]
    ],
-   "slots": 4160,
+   "slots": 4121,
    "slots_before": 4654,
    "title": "Retail Trader"
   },
@@ -13214,9 +13214,13 @@
     [
      "2026-12-15T07:34:43Z",
      2
+    ],
+    [
+     "2026-12-17T02:29:30Z",
+     1
     ]
    ],
-   "slots": 2,
+   "slots": 1,
    "title": "Domain Professional – Product Evaluation Panel"
   },
   "list_AAABojhWMEiZElrt4-lAIqvV": {
@@ -13687,6 +13691,23 @@
    "slots": 20,
    "title": "Staff Oracle Fusion Procure-to-Pay & Fixed Assets Lead"
   },
+  "list_AAABokPO4swzUfNZnbtJBZ7Q": {
+   "active": true,
+   "category": null,
+   "closed_at": null,
+   "commitment": "hourly",
+   "first_seen": "2026-12-17T02:29:30Z",
+   "id": "list_AAABokPO4swzUfNZnbtJBZ7Q",
+   "location": "Remote",
+   "misses": 0,
+   "posted": "2026-12-05T01:26:02",
+   "rate_freq": "hourly",
+   "rate_max": 70.0,
+   "rate_min": 70.0,
+   "reopen_count": 0,
+   "slots": 13,
+   "title": "Weaving Drafts Expert"
+  },
   "list_AAABokUrOdeP5HgYNCNHjICh": {
    "active": true,
    "category": null,
@@ -13748,6 +13769,23 @@
    "slots": 1,
    "title": "Net Lease & Sale-Leaseback Investment Professional (Senior Associate / VP)"
   },
+  "list_AAABolIOBRxsjrbK1uFLzqXr": {
+   "active": true,
+   "category": null,
+   "closed_at": null,
+   "commitment": "hourly",
+   "first_seen": "2026-12-17T02:29:30Z",
+   "id": "list_AAABolIOBRxsjrbK1uFLzqXr",
+   "location": "Remote",
+   "misses": 0,
+   "posted": "2026-12-07T19:49:40",
+   "rate_freq": "hourly",
+   "rate_max": 85.0,
+   "rate_min": 85.0,
+   "reopen_count": 0,
+   "slots": 4,
+   "title": "Encoded UT Weld Data Expert (PAUT / TOFD, Level II / III)"
+  },
   "list_AAABolki41Gt1aMT_bVKI6NK": {
    "active": true,
    "category": null,
@@ -13808,10 +13846,11 @@
    "id": "list_AAABolkjFFcbW5RZMJVG85hL",
    "location": "United States (remote)",
    "misses": 0,
+   "pay_before": 70.0,
    "posted": "2026-12-09T04:50:01",
    "rate_freq": "hourly",
-   "rate_max": 70.0,
-   "rate_min": 55.0,
+   "rate_max": 85.0,
+   "rate_min": 65.0,
    "reopen_count": 0,
    "slots": 2,
    "title": "SDR / BDR – AI Agent Evaluation"
@@ -13884,6 +13923,74 @@
    "reopen_count": 0,
    "slots": 220,
    "title": "Litigation Experts"
+  },
+  "list_AAABomJQ4L0QF0ON48dNloRj": {
+   "active": true,
+   "category": null,
+   "closed_at": null,
+   "commitment": "hourly",
+   "first_seen": "2026-12-17T02:29:30Z",
+   "id": "list_AAABomJQ4L0QF0ON48dNloRj",
+   "location": "Remote",
+   "misses": 0,
+   "posted": "2026-12-10T23:36:37",
+   "rate_freq": "hourly",
+   "rate_max": 70.0,
+   "rate_min": 70.0,
+   "reopen_count": 0,
+   "slots": 162,
+   "title": "Health Coach Annotator"
+  },
+  "list_AAABomJQ9ep0RTbr6S1DbKbJ": {
+   "active": true,
+   "category": null,
+   "closed_at": null,
+   "commitment": "hourly",
+   "first_seen": "2026-12-17T02:29:30Z",
+   "id": "list_AAABomJQ9ep0RTbr6S1DbKbJ",
+   "location": "Remote",
+   "misses": 0,
+   "posted": "2026-12-10T23:36:43",
+   "rate_freq": "hourly",
+   "rate_max": 70.0,
+   "rate_min": 70.0,
+   "reopen_count": 0,
+   "slots": 100,
+   "title": "Physical Therapist / Fitness Writer"
+  },
+  "list_AAABomJQty7Xv2lfRaJP_5r-": {
+   "active": true,
+   "category": null,
+   "closed_at": null,
+   "commitment": "hourly",
+   "first_seen": "2026-12-17T02:29:30Z",
+   "id": "list_AAABomJQty7Xv2lfRaJP_5r-",
+   "location": "Remote",
+   "misses": 0,
+   "posted": "2026-12-10T23:36:27",
+   "rate_freq": "hourly",
+   "rate_max": 70.0,
+   "rate_min": 70.0,
+   "reopen_count": 0,
+   "slots": 185,
+   "title": "Nutrition & Dietary Habits Annotator"
+  },
+  "list_AAABomJQymz9a66E9gZLZp4Z": {
+   "active": true,
+   "category": null,
+   "closed_at": null,
+   "commitment": "hourly",
+   "first_seen": "2026-12-17T02:29:30Z",
+   "id": "list_AAABomJQymz9a66E9gZLZp4Z",
+   "location": "Remote",
+   "misses": 0,
+   "posted": "2026-12-10T23:36:32",
+   "rate_freq": "hourly",
+   "rate_max": 150.0,
+   "rate_min": 90.0,
+   "reopen_count": 0,
+   "slots": 98,
+   "title": "Sleep Annotator"
   },
   "list_AAABomLwFrz2T7Zz35JM4oQz": {
    "active": true,
