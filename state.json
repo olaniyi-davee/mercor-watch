@@ -36,6 +36,23 @@
    "slots": null,
    "title": "SOC Investigation Specialist Talent Network"
   },
+  "list_AAABmPykXH75hvIzlOVAH5yr": {
+   "active": true,
+   "category": "Business Operations",
+   "closed_at": null,
+   "commitment": "full-time",
+   "first_seen": "2026-12-17T23:16:52Z",
+   "id": "list_AAABmPykXH75hvIzlOVAH5yr",
+   "location": "South America",
+   "misses": 0,
+   "posted": "2025-08-30T20:21:28",
+   "rate_freq": "yearly",
+   "rate_max": 55000.0,
+   "rate_min": 35000.0,
+   "reopen_count": 0,
+   "slots": 6,
+   "title": "Customer Success - Operations (LatAm)"
+  },
   "list_AAABn0MTnuGa6YO-AKFD_ah0": {
    "active": false,
    "category": "Finance",
@@ -1015,21 +1032,21 @@
    "title": "Physicist Talent Network"
   },
   "list_AAABnOP9NgGZSJmIf4dF5rx2": {
-   "active": false,
+   "active": true,
    "category": "Software Engineering",
-   "closed_at": "2026-11-29T09:37:42Z",
+   "closed_at": null,
    "commitment": "full-time",
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABnOP9NgGZSJmIf4dF5rx2",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 2,
+   "misses": 0,
    "posted": "2026-03-12T21:39:08",
    "rate_freq": "yearly",
    "rate_max": 45000.0,
    "rate_min": 30000.0,
-   "reopen_count": 1,
-   "slots": 2,
+   "reopen_count": 2,
+   "slots": 5,
    "title": "Customer Success Engineer (India)"
   },
   "list_AAABnQw10KNPyjduO8lAFo-e": {
@@ -1689,21 +1706,21 @@
    "title": "Litigation Expert"
   },
   "list_AAABnfiedfZUWZxgc0lLT79a": {
-   "active": false,
+   "active": true,
    "category": "Software Engineering",
-   "closed_at": "2026-11-29T09:37:42Z",
+   "closed_at": null,
    "commitment": "full-time",
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABnfiedfZUWZxgc0lLT79a",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 2,
+   "misses": 0,
    "posted": "2026-05-05T14:50:27",
    "rate_freq": "yearly",
    "rate_max": 50000.0,
    "rate_min": 35000.0,
-   "reopen_count": 1,
-   "slots": 1,
+   "reopen_count": 2,
+   "slots": 5,
    "title": "Customer Success Engineer (LatAm)"
   },
   "list_AAABnlNc5vKNKKMWYLxGQ7NX": {
@@ -5572,10 +5589,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-12T18:30:44Z",
-     4665
-    ],
-    [
      "2026-12-12T19:52:44Z",
      4652
     ],
@@ -5650,9 +5663,13 @@
     [
      "2026-12-17T19:51:25Z",
      3795
+    ],
+    [
+     "2026-12-17T23:16:52Z",
+     3785
     ]
    ],
-   "slots": 3795,
+   "slots": 3785,
    "slots_before": 4654,
    "title": "Retail Trader"
   },
@@ -9421,10 +9438,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-11-18T10:05:51Z",
-     29
-    ],
-    [
      "2026-11-18T14:24:36Z",
      27
     ],
@@ -9499,9 +9512,13 @@
     [
      "2026-12-16T03:07:35Z",
      10
+    ],
+    [
+     "2026-12-17T23:16:52Z",
+     11
     ]
    ],
-   "slots": 10,
+   "slots": 11,
    "slots_before": 33,
    "title": "HR Expert"
   },
@@ -12413,10 +12430,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-05T19:11:12Z",
-     191
-    ],
-    [
      "2026-12-05T20:54:22Z",
      190
     ],
@@ -12491,9 +12504,13 @@
     [
      "2026-12-16T22:13:27Z",
      106
+    ],
+    [
+     "2026-12-17T23:16:52Z",
+     104
     ]
    ],
-   "slots": 106,
+   "slots": 104,
    "title": "Higher Education Experts"
   },
   "list_AAABog7vaaMr5nj4ulxCxpG4": {
@@ -13776,6 +13793,23 @@
    "slots": 1,
    "title": "Net Lease & Sale-Leaseback Investment Professional (Senior Associate / VP)"
   },
+  "list_AAABol1knbYf-WV9DVpDEq-u": {
+   "active": true,
+   "category": null,
+   "closed_at": null,
+   "commitment": "hourly",
+   "first_seen": "2026-12-17T23:16:52Z",
+   "id": "list_AAABol1knbYf-WV9DVpDEq-u",
+   "location": "Remote",
+   "misses": 0,
+   "posted": "2026-12-10T00:40:04",
+   "rate_freq": "hourly",
+   "rate_max": 85.0,
+   "rate_min": 85.0,
+   "reopen_count": 0,
+   "slots": 40,
+   "title": "Security Researcher"
+  },
   "list_AAABolIOBRxsjrbK1uFLzqXr": {
    "active": true,
    "category": null,
@@ -13957,9 +13991,13 @@
     [
      "2026-12-17T19:51:25Z",
      149
+    ],
+    [
+     "2026-12-17T23:16:52Z",
+     143
     ]
    ],
-   "slots": 149,
+   "slots": 143,
    "title": "Health Coach Annotator"
   },
   "list_AAABomJQ9ep0RTbr6S1DbKbJ": {
@@ -13976,7 +14014,13 @@
    "rate_max": 70.0,
    "rate_min": 70.0,
    "reopen_count": 0,
-   "slots": 100,
+   "slot_hist": [
+    [
+     "2026-12-17T23:16:52Z",
+     99
+    ]
+   ],
+   "slots": 99,
    "title": "Physical Therapist / Fitness Writer"
   },
   "list_AAABomJQty7Xv2lfRaJP_5r-": {
@@ -13997,9 +14041,13 @@
     [
      "2026-12-17T19:51:25Z",
      180
+    ],
+    [
+     "2026-12-17T23:16:52Z",
+     178
     ]
    ],
-   "slots": 180,
+   "slots": 178,
    "title": "Nutrition & Dietary Habits Annotator"
   },
   "list_AAABomJQymz9a66E9gZLZp4Z": {
@@ -14020,9 +14068,13 @@
     [
      "2026-12-17T19:51:25Z",
      97
+    ],
+    [
+     "2026-12-17T23:16:52Z",
+     96
     ]
    ],
-   "slots": 97,
+   "slots": 96,
    "title": "Sleep Annotator"
   },
   "list_AAABomLwFrz2T7Zz35JM4oQz": {
@@ -14211,6 +14263,23 @@
    "reopen_count": 0,
    "slots": 5,
    "title": "Sports Law Experts"
+  },
+  "list_AAABooYjH4lBRmU0URhPRb0q": {
+   "active": true,
+   "category": null,
+   "closed_at": null,
+   "commitment": "task-based",
+   "first_seen": "2026-12-17T23:16:52Z",
+   "id": "list_AAABooYjH4lBRmU0URhPRb0q",
+   "location": "Remote (United States, excluding California)",
+   "misses": 0,
+   "posted": "2026-12-17T22:32:59",
+   "rate_freq": "one-time",
+   "rate_max": 70.0,
+   "rate_min": 70.0,
+   "reopen_count": 0,
+   "slots": 20,
+   "title": "Bay Club Members – One-Time Paid Research Call"
   }
  }
 }
