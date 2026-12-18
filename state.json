@@ -5593,10 +5593,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-12T22:53:08Z",
-     4670
-    ],
-    [
      "2026-12-12T23:52:27Z",
      4672
     ],
@@ -5671,9 +5667,13 @@
     [
      "2026-12-18T15:17:43Z",
      3540
+    ],
+    [
+     "2026-12-18T19:49:34Z",
+     3494
     ]
    ],
-   "slots": 3540,
+   "slots": 3494,
    "slots_before": 4654,
    "title": "Retail Trader"
   },
@@ -9818,10 +9818,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-11-18T00:59:12Z",
-     28
-    ],
-    [
      "2026-11-18T03:04:00Z",
      27
     ],
@@ -9896,9 +9892,13 @@
     [
      "2026-12-18T08:36:10Z",
      55
+    ],
+    [
+     "2026-12-18T19:49:34Z",
+     54
     ]
    ],
-   "slots": 55,
+   "slots": 54,
    "slots_before": 47,
    "title": "Investment Banking Expert"
   },
@@ -13829,9 +13829,13 @@
     [
      "2026-12-18T15:17:43Z",
      28
+    ],
+    [
+     "2026-12-18T19:49:34Z",
+     26
     ]
    ],
-   "slots": 28,
+   "slots": 26,
    "title": "Security Researcher"
   },
   "list_AAABolIOBRxsjrbK1uFLzqXr": {
@@ -14031,9 +14035,13 @@
     [
      "2026-12-18T15:17:43Z",
      136
+    ],
+    [
+     "2026-12-18T19:49:34Z",
+     132
     ]
    ],
-   "slots": 136,
+   "slots": 132,
    "title": "Health Coach Annotator"
   },
   "list_AAABomJQ9ep0RTbr6S1DbKbJ": {
@@ -14093,9 +14101,13 @@
     [
      "2026-12-18T15:17:43Z",
      174
+    ],
+    [
+     "2026-12-18T19:49:34Z",
+     173
     ]
    ],
-   "slots": 174,
+   "slots": 173,
    "title": "Nutrition & Dietary Habits Annotator"
   },
   "list_AAABomJQymz9a66E9gZLZp4Z": {
@@ -14214,6 +14226,74 @@
    "slots": 4,
    "title": "Regional Data Center Siting & Permitting Expert"
   },
+  "list_AAABonL9bUE2YohNvK9KkZCZ": {
+   "active": true,
+   "category": null,
+   "closed_at": null,
+   "commitment": "part-time",
+   "first_seen": "2026-12-18T19:49:34Z",
+   "id": "list_AAABonL9bUE2YohNvK9KkZCZ",
+   "location": null,
+   "misses": 0,
+   "posted": "2026-12-14T05:19:01",
+   "rate_freq": "hourly",
+   "rate_max": 80.0,
+   "rate_min": 80.0,
+   "reopen_count": 0,
+   "slots": 2,
+   "title": "Salon Owner for Live AI Assistant Sessions"
+  },
+  "list_AAABonL9c0J7MTLEdytCvr2-": {
+   "active": true,
+   "category": null,
+   "closed_at": null,
+   "commitment": "part-time",
+   "first_seen": "2026-12-18T19:49:34Z",
+   "id": "list_AAABonL9c0J7MTLEdytCvr2-",
+   "location": null,
+   "misses": 0,
+   "posted": "2026-12-14T05:19:02",
+   "rate_freq": "hourly",
+   "rate_max": 70.0,
+   "rate_min": 70.0,
+   "reopen_count": 0,
+   "slots": 1,
+   "title": "Salon Front-Desk or Salon Manager: AI Agent Evaluation"
+  },
+  "list_AAABonL9dw_PdF1ZeA1GHq-D": {
+   "active": true,
+   "category": null,
+   "closed_at": null,
+   "commitment": "part-time",
+   "first_seen": "2026-12-18T19:49:34Z",
+   "id": "list_AAABonL9dw_PdF1ZeA1GHq-D",
+   "location": null,
+   "misses": 0,
+   "posted": "2026-12-14T05:19:03",
+   "rate_freq": "hourly",
+   "rate_max": 105.0,
+   "rate_min": 105.0,
+   "reopen_count": 0,
+   "slots": 1,
+   "title": "Small-Business Bookkeeper: AI Agent Evaluation"
+  },
+  "list_AAABonL9ezkCCM1uBpVLPokb": {
+   "active": true,
+   "category": null,
+   "closed_at": null,
+   "commitment": "part-time",
+   "first_seen": "2026-12-18T19:49:34Z",
+   "id": "list_AAABonL9ezkCCM1uBpVLPokb",
+   "location": null,
+   "misses": 0,
+   "posted": "2026-12-14T05:19:05",
+   "rate_freq": "hourly",
+   "rate_max": 80.0,
+   "rate_min": 80.0,
+   "reopen_count": 0,
+   "slots": 1,
+   "title": "Small-Business Marketer: AI Agent Evaluation"
+  },
   "list_AAABonn38zdOmfyPN-ZOKYLO": {
    "active": true,
    "category": null,
@@ -14324,7 +14404,7 @@
    "first_seen": "2026-12-17T23:16:52Z",
    "id": "list_AAABooYjH4lBRmU0URhPRb0q",
    "location": "Remote (United States, excluding California)",
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-12-17T22:32:59",
    "rate_freq": "one-time",
    "rate_max": 70.0,
@@ -14342,6 +14422,91 @@
    ],
    "slots": 15,
    "title": "Bay Club Members – One-Time Paid Research Call"
+  },
+  "list_AAABoonmW1vmpGFSyAZJFLKc": {
+   "active": true,
+   "category": null,
+   "closed_at": null,
+   "commitment": "part-time",
+   "first_seen": "2026-12-18T19:49:34Z",
+   "id": "list_AAABoonmW1vmpGFSyAZJFLKc",
+   "location": null,
+   "misses": 0,
+   "posted": "2026-12-18T16:05:05",
+   "rate_freq": "hourly",
+   "rate_max": 100.0,
+   "rate_min": 100.0,
+   "reopen_count": 0,
+   "slots": 1,
+   "title": "Task and Run Engineer: AI Agent Evaluation"
+  },
+  "list_AAABoonmY9Iu88fqvWJPzIuv": {
+   "active": true,
+   "category": null,
+   "closed_at": null,
+   "commitment": "part-time",
+   "first_seen": "2026-12-18T19:49:34Z",
+   "id": "list_AAABoonmY9Iu88fqvWJPzIuv",
+   "location": null,
+   "misses": 0,
+   "posted": "2026-12-18T16:05:07",
+   "rate_freq": "hourly",
+   "rate_max": 70.0,
+   "rate_min": 70.0,
+   "reopen_count": 0,
+   "slots": 1,
+   "title": "Reviewer: AI Agent Evaluation"
+  },
+  "list_AAABoonma-T2t-IdxLNIR50-": {
+   "active": true,
+   "category": null,
+   "closed_at": null,
+   "commitment": "part-time",
+   "first_seen": "2026-12-18T19:49:34Z",
+   "id": "list_AAABoonma-T2t-IdxLNIR50-",
+   "location": null,
+   "misses": 0,
+   "posted": "2026-12-18T16:05:09",
+   "rate_freq": "hourly",
+   "rate_max": 80.0,
+   "rate_min": 80.0,
+   "reopen_count": 0,
+   "slots": 1,
+   "title": "Auditor: AI Agent Evaluation"
+  },
+  "list_AAABoonmdO7Zzl9KXv5IPpev": {
+   "active": true,
+   "category": null,
+   "closed_at": null,
+   "commitment": "part-time",
+   "first_seen": "2026-12-18T19:49:34Z",
+   "id": "list_AAABoonmdO7Zzl9KXv5IPpev",
+   "location": null,
+   "misses": 0,
+   "posted": "2026-12-18T16:05:12",
+   "rate_freq": "hourly",
+   "rate_max": 80.0,
+   "rate_min": 80.0,
+   "reopen_count": 0,
+   "slots": 1,
+   "title": "Quality Lead: AI Agent Evaluation"
+  },
+  "list_AAABoonmh9Obk1B9yzVP0oAV": {
+   "active": true,
+   "category": null,
+   "closed_at": null,
+   "commitment": "part-time",
+   "first_seen": "2026-12-18T19:49:34Z",
+   "id": "list_AAABoonmh9Obk1B9yzVP0oAV",
+   "location": null,
+   "misses": 0,
+   "posted": "2026-12-18T16:05:16",
+   "rate_freq": "hourly",
+   "rate_max": 200.0,
+   "rate_min": 200.0,
+   "reopen_count": 0,
+   "slots": 1,
+   "title": "Environment Engineer: AI Agent Evaluation"
   }
  }
 }
