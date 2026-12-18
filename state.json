@@ -5589,10 +5589,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-12T19:52:44Z",
-     4652
-    ],
-    [
      "2026-12-12T20:51:37Z",
      4643
     ],
@@ -5667,9 +5663,13 @@
     [
      "2026-12-17T23:16:52Z",
      3785
+    ],
+    [
+     "2026-12-18T02:26:48Z",
+     3737
     ]
    ],
-   "slots": 3785,
+   "slots": 3737,
    "slots_before": 4654,
    "title": "Retail Trader"
   },
@@ -12430,10 +12430,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-05T20:54:22Z",
-     190
-    ],
-    [
      "2026-12-05T22:23:44Z",
      187
     ],
@@ -12508,9 +12504,13 @@
     [
      "2026-12-17T23:16:52Z",
      104
+    ],
+    [
+     "2026-12-18T02:26:48Z",
+     101
     ]
    ],
-   "slots": 104,
+   "slots": 101,
    "title": "Higher Education Experts"
   },
   "list_AAABog7vaaMr5nj4ulxCxpG4": {
@@ -12971,9 +12971,13 @@
     [
      "2026-12-05T23:08:06Z",
      214
+    ],
+    [
+     "2026-12-18T02:26:48Z",
+     206
     ]
    ],
-   "slots": 207,
+   "slots": 206,
    "title": "Chemical Engineering Experts"
   },
   "list_AAABohql8UZlhtNdgRhBuI4Z": {
@@ -13995,9 +13999,13 @@
     [
      "2026-12-17T23:16:52Z",
      143
+    ],
+    [
+     "2026-12-18T02:26:48Z",
+     138
     ]
    ],
-   "slots": 143,
+   "slots": 138,
    "title": "Health Coach Annotator"
   },
   "list_AAABomJQ9ep0RTbr6S1DbKbJ": {
@@ -14045,9 +14053,13 @@
     [
      "2026-12-17T23:16:52Z",
      178
+    ],
+    [
+     "2026-12-18T02:26:48Z",
+     176
     ]
    ],
-   "slots": 178,
+   "slots": 176,
    "title": "Nutrition & Dietary Habits Annotator"
   },
   "list_AAABomJQymz9a66E9gZLZp4Z": {
@@ -14278,7 +14290,13 @@
    "rate_max": 70.0,
    "rate_min": 70.0,
    "reopen_count": 0,
-   "slots": 20,
+   "slot_hist": [
+    [
+     "2026-12-18T02:26:48Z",
+     16
+    ]
+   ],
+   "slots": 16,
    "title": "Bay Club Members – One-Time Paid Research Call"
   }
  }
