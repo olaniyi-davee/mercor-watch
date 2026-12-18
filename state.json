@@ -5589,10 +5589,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-12T20:51:37Z",
-     4643
-    ],
-    [
      "2026-12-12T21:56:04Z",
      4676
     ],
@@ -5667,9 +5663,13 @@
     [
      "2026-12-18T02:26:48Z",
      3737
+    ],
+    [
+     "2026-12-18T08:36:10Z",
+     3626
     ]
    ],
-   "slots": 3737,
+   "slots": 3626,
    "slots_before": 4654,
    "title": "Retail Trader"
   },
@@ -9814,10 +9814,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-11-17T22:19:33Z",
-     29
-    ],
-    [
      "2026-11-18T00:59:12Z",
      28
     ],
@@ -9892,9 +9888,13 @@
     [
      "2026-12-16T14:13:06Z",
      56
+    ],
+    [
+     "2026-12-18T08:36:10Z",
+     55
     ]
    ],
-   "slots": 56,
+   "slots": 55,
    "slots_before": 47,
    "title": "Investment Banking Expert"
   },
@@ -12430,10 +12430,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-05T22:23:44Z",
-     187
-    ],
-    [
      "2026-12-05T23:08:06Z",
      186
     ],
@@ -12508,9 +12504,13 @@
     [
      "2026-12-18T02:26:48Z",
      101
+    ],
+    [
+     "2026-12-18T08:36:10Z",
+     100
     ]
    ],
-   "slots": 101,
+   "slots": 100,
    "title": "Higher Education Experts"
   },
   "list_AAABog7vaaMr5nj4ulxCxpG4": {
@@ -12849,7 +12849,13 @@
    "rate_max": 130.0,
    "rate_min": 130.0,
    "reopen_count": 0,
-   "slots": 212,
+   "slot_hist": [
+    [
+     "2026-12-18T08:36:10Z",
+     211
+    ]
+   ],
+   "slots": 211,
    "title": "Public Health Experts"
   },
   "list_AAABohqcDWwaXV8VM_tDTpZR": {
@@ -13811,7 +13817,13 @@
    "rate_max": 85.0,
    "rate_min": 85.0,
    "reopen_count": 0,
-   "slots": 40,
+   "slot_hist": [
+    [
+     "2026-12-18T08:36:10Z",
+     36
+    ]
+   ],
+   "slots": 36,
    "title": "Security Researcher"
   },
   "list_AAABolIOBRxsjrbK1uFLzqXr": {
@@ -14003,9 +14015,13 @@
     [
      "2026-12-18T02:26:48Z",
      138
+    ],
+    [
+     "2026-12-18T08:36:10Z",
+     137
     ]
    ],
-   "slots": 138,
+   "slots": 137,
    "title": "Health Coach Annotator"
   },
   "list_AAABomJQ9ep0RTbr6S1DbKbJ": {
@@ -14057,9 +14073,13 @@
     [
      "2026-12-18T02:26:48Z",
      176
+    ],
+    [
+     "2026-12-18T08:36:10Z",
+     175
     ]
    ],
-   "slots": 176,
+   "slots": 175,
    "title": "Nutrition & Dietary Habits Annotator"
   },
   "list_AAABomJQymz9a66E9gZLZp4Z": {
@@ -14294,9 +14314,13 @@
     [
      "2026-12-18T02:26:48Z",
      16
+    ],
+    [
+     "2026-12-18T08:36:10Z",
+     15
     ]
    ],
-   "slots": 16,
+   "slots": 15,
    "title": "Bay Club Members – One-Time Paid Research Call"
   }
  }
