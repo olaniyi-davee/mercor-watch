@@ -656,9 +656,13 @@
     [
      "2026-12-18T15:17:43Z",
      8
+    ],
+    [
+     "2026-12-18T23:09:36Z",
+     7
     ]
    ],
-   "slots": 8,
+   "slots": 7,
    "title": "Voice Actor: CX Agent Voice Cloning (UK English)"
   },
   "list_AAABn9frMRn_uyjbOmxIjp8i": {
@@ -5593,10 +5597,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-12T23:52:27Z",
-     4672
-    ],
-    [
      "2026-12-13T01:13:24Z",
      4663
     ],
@@ -5671,9 +5671,13 @@
     [
      "2026-12-18T19:49:34Z",
      3494
+    ],
+    [
+     "2026-12-18T23:09:36Z",
+     3446
     ]
    ],
-   "slots": 3494,
+   "slots": 3446,
    "slots_before": 4654,
    "title": "Retail Trader"
   },
@@ -9616,10 +9620,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-11-18T22:40:49Z",
-     35
-    ],
-    [
      "2026-11-19T04:32:23Z",
      37
     ],
@@ -9694,9 +9694,13 @@
     [
      "2026-12-13T06:51:24Z",
      34
+    ],
+    [
+     "2026-12-18T23:09:36Z",
+     33
     ]
    ],
-   "slots": 34,
+   "slots": 33,
    "slots_before": 26,
    "title": "Accounting Expert"
   },
@@ -9959,7 +9963,7 @@
    "id": "list_AAABodjkhcin__KeNFZHg54O",
    "location": "Remote (US)",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-14T07:10:18",
    "rate_freq": "hourly",
    "rate_max": 125.0,
@@ -13236,7 +13240,7 @@
    "id": "list_AAABojhKgTYwwN0ACipF7oQa",
    "location": "Remote",
    "low_alerted": true,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-12-02T19:45:37",
    "rate_freq": "hourly",
    "rate_max": 74.0,
@@ -14039,9 +14043,13 @@
     [
      "2026-12-18T19:49:34Z",
      132
+    ],
+    [
+     "2026-12-18T23:09:36Z",
+     124
     ]
    ],
-   "slots": 132,
+   "slots": 124,
    "title": "Health Coach Annotator"
   },
   "list_AAABomJQ9ep0RTbr6S1DbKbJ": {
@@ -14105,9 +14113,13 @@
     [
      "2026-12-18T19:49:34Z",
      173
+    ],
+    [
+     "2026-12-18T23:09:36Z",
+     161
     ]
    ],
-   "slots": 173,
+   "slots": 161,
    "title": "Nutrition & Dietary Habits Annotator"
   },
   "list_AAABomJQymz9a66E9gZLZp4Z": {
@@ -14397,14 +14409,14 @@
    "title": "Sports Law Experts"
   },
   "list_AAABooYjH4lBRmU0URhPRb0q": {
-   "active": true,
+   "active": false,
    "category": null,
-   "closed_at": null,
+   "closed_at": "2026-12-18T23:09:36Z",
    "commitment": "task-based",
    "first_seen": "2026-12-17T23:16:52Z",
    "id": "list_AAABooYjH4lBRmU0URhPRb0q",
    "location": "Remote (United States, excluding California)",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-12-17T22:32:59",
    "rate_freq": "one-time",
    "rate_max": 70.0,
