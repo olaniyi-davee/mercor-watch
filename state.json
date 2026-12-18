@@ -652,9 +652,13 @@
     [
      "2026-11-24T19:28:28Z",
      9
+    ],
+    [
+     "2026-12-18T15:17:43Z",
+     8
     ]
    ],
-   "slots": 9,
+   "slots": 8,
    "title": "Voice Actor: CX Agent Voice Cloning (UK English)"
   },
   "list_AAABn9frMRn_uyjbOmxIjp8i": {
@@ -5589,10 +5593,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-12T21:56:04Z",
-     4676
-    ],
-    [
      "2026-12-12T22:53:08Z",
      4670
     ],
@@ -5667,9 +5667,13 @@
     [
      "2026-12-18T08:36:10Z",
      3626
+    ],
+    [
+     "2026-12-18T15:17:43Z",
+     3540
     ]
    ],
-   "slots": 3626,
+   "slots": 3540,
    "slots_before": 4654,
    "title": "Retail Trader"
   },
@@ -13821,9 +13825,13 @@
     [
      "2026-12-18T08:36:10Z",
      36
+    ],
+    [
+     "2026-12-18T15:17:43Z",
+     28
     ]
    ],
-   "slots": 36,
+   "slots": 28,
    "title": "Security Researcher"
   },
   "list_AAABolIOBRxsjrbK1uFLzqXr": {
@@ -14019,9 +14027,13 @@
     [
      "2026-12-18T08:36:10Z",
      137
+    ],
+    [
+     "2026-12-18T15:17:43Z",
+     136
     ]
    ],
-   "slots": 137,
+   "slots": 136,
    "title": "Health Coach Annotator"
   },
   "list_AAABomJQ9ep0RTbr6S1DbKbJ": {
@@ -14077,9 +14089,13 @@
     [
      "2026-12-18T08:36:10Z",
      175
+    ],
+    [
+     "2026-12-18T15:17:43Z",
+     174
     ]
    ],
-   "slots": 175,
+   "slots": 174,
    "title": "Nutrition & Dietary Habits Annotator"
   },
   "list_AAABomJQymz9a66E9gZLZp4Z": {
@@ -14104,9 +14120,13 @@
     [
      "2026-12-17T23:16:52Z",
      96
+    ],
+    [
+     "2026-12-18T15:17:43Z",
+     95
     ]
    ],
-   "slots": 96,
+   "slots": 95,
    "title": "Sleep Annotator"
   },
   "list_AAABomLwFrz2T7Zz35JM4oQz": {
