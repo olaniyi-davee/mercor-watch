@@ -323,10 +323,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-11-19T03:30:05Z",
-     7897
-    ],
-    [
      "2026-11-19T06:32:59Z",
      7898
     ],
@@ -401,9 +397,13 @@
     [
      "2026-12-16T22:13:27Z",
      7922
+    ],
+    [
+     "2026-12-19T13:37:47Z",
+     7923
     ]
    ],
-   "slots": 7922,
+   "slots": 7923,
    "slots_before": 7914,
    "title": "Stanford Youth Study — US Parents & Kids (Age 9–13)"
   },
@@ -666,9 +666,13 @@
     [
      "2026-12-18T23:09:36Z",
      7
+    ],
+    [
+     "2026-12-19T13:37:47Z",
+     6
     ]
    ],
-   "slots": 7,
+   "slots": 6,
    "title": "Voice Actor: CX Agent Voice Cloning (UK English)"
   },
   "list_AAABn9frMRn_uyjbOmxIjp8i": {
@@ -5603,10 +5607,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-13T04:45:35Z",
-     4654
-    ],
-    [
      "2026-12-13T06:51:24Z",
      4660
     ],
@@ -5681,9 +5681,13 @@
     [
      "2026-12-19T07:46:05Z",
      3397
+    ],
+    [
+     "2026-12-19T13:37:47Z",
+     3354
     ]
    ],
-   "slots": 3397,
+   "slots": 3354,
    "slots_before": 4654,
    "title": "Retail Trader"
   },
@@ -8280,7 +8284,7 @@
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABocYnLzYgfj-BoRdL-rIt",
    "location": "United States",
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-10T15:50:19",
    "rate_freq": "hourly",
    "rate_max": 90.0,
@@ -8297,7 +8301,7 @@
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABocYnVCQtatrGQj5G4767",
    "location": "United States",
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-10T15:50:28",
    "rate_freq": "hourly",
    "rate_max": 80.0,
@@ -13847,9 +13851,13 @@
     [
      "2026-12-19T07:46:05Z",
      25
+    ],
+    [
+     "2026-12-19T13:37:47Z",
+     24
     ]
    ],
-   "slots": 25,
+   "slots": 24,
    "title": "Security Researcher"
   },
   "list_AAABolIOBRxsjrbK1uFLzqXr": {
@@ -14065,9 +14073,13 @@
     [
      "2026-12-19T07:46:05Z",
      115
+    ],
+    [
+     "2026-12-19T13:37:47Z",
+     114
     ]
    ],
-   "slots": 115,
+   "slots": 114,
    "title": "Health Coach Annotator"
   },
   "list_AAABomJQ9ep0RTbr6S1DbKbJ": {
@@ -14088,9 +14100,13 @@
     [
      "2026-12-17T23:16:52Z",
      99
+    ],
+    [
+     "2026-12-19T13:37:47Z",
+     100
     ]
    ],
-   "slots": 99,
+   "slots": 100,
    "title": "Physical Therapist / Fitness Writer"
   },
   "list_AAABomJQty7Xv2lfRaJP_5r-": {
@@ -14143,9 +14159,13 @@
     [
      "2026-12-19T07:46:05Z",
      156
+    ],
+    [
+     "2026-12-19T13:37:47Z",
+     155
     ]
    ],
-   "slots": 156,
+   "slots": 155,
    "title": "Nutrition & Dietary Habits Annotator"
   },
   "list_AAABomJQymz9a66E9gZLZp4Z": {
@@ -14433,6 +14453,23 @@
    "reopen_count": 0,
    "slots": 5,
    "title": "Sports Law Experts"
+  },
+  "list_AAABoo53suph4EJ_3Q9Lb53U": {
+   "active": true,
+   "category": null,
+   "closed_at": null,
+   "commitment": "hourly",
+   "first_seen": "2026-12-19T13:37:47Z",
+   "id": "list_AAABoo53suph4EJ_3Q9Lb53U",
+   "location": "Remote",
+   "misses": 0,
+   "posted": "2026-12-19T13:22:19",
+   "rate_freq": "hourly",
+   "rate_max": 180.0,
+   "rate_min": 150.0,
+   "reopen_count": 0,
+   "slots": 5,
+   "title": "Finance, Tax, Audit & Consulting Professionals: AI Question Writing"
   },
   "list_AAABooYjH4lBRmU0URhPRb0q": {
    "active": false,
