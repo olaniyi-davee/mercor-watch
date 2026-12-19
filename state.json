@@ -323,10 +323,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-11-19T06:32:59Z",
-     7898
-    ],
-    [
      "2026-11-19T19:41:28Z",
      7903
     ],
@@ -401,9 +397,13 @@
     [
      "2026-12-19T13:37:47Z",
      7923
+    ],
+    [
+     "2026-12-19T17:52:26Z",
+     7924
     ]
    ],
-   "slots": 7923,
+   "slots": 7924,
    "slots_before": 7914,
    "title": "Stanford Youth Study — US Parents & Kids (Age 9–13)"
   },
@@ -5607,10 +5607,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-13T06:51:24Z",
-     4660
-    ],
-    [
      "2026-12-13T22:27:30Z",
      4596
     ],
@@ -5685,9 +5681,13 @@
     [
      "2026-12-19T13:37:47Z",
      3354
+    ],
+    [
+     "2026-12-19T17:52:26Z",
+     3316
     ]
    ],
-   "slots": 3354,
+   "slots": 3316,
    "slots_before": 4654,
    "title": "Retail Trader"
   },
@@ -8277,14 +8277,14 @@
    "title": "Individual Tax Professional (CPA / EA)"
   },
   "list_AAABocYnLzYgfj-BoRdL-rIt": {
-   "active": true,
+   "active": false,
    "category": "Business Operations",
-   "closed_at": null,
+   "closed_at": "2026-12-19T17:52:26Z",
    "commitment": "full-time",
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABocYnLzYgfj-BoRdL-rIt",
    "location": "United States",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-11-10T15:50:19",
    "rate_freq": "hourly",
    "rate_max": 90.0,
@@ -8294,14 +8294,14 @@
    "title": "Enterprise Marketing Domain Expert"
   },
   "list_AAABocYnVCQtatrGQj5G4767": {
-   "active": true,
+   "active": false,
    "category": "Business Operations",
-   "closed_at": null,
+   "closed_at": "2026-12-19T17:52:26Z",
    "commitment": "full-time",
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABocYnVCQtatrGQj5G4767",
    "location": "United States",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-11-10T15:50:28",
    "rate_freq": "hourly",
    "rate_max": 80.0,
@@ -14077,9 +14077,13 @@
     [
      "2026-12-19T13:37:47Z",
      114
+    ],
+    [
+     "2026-12-19T17:52:26Z",
+     110
     ]
    ],
-   "slots": 114,
+   "slots": 110,
    "title": "Health Coach Annotator"
   },
   "list_AAABomJQ9ep0RTbr6S1DbKbJ": {
@@ -14163,9 +14167,13 @@
     [
      "2026-12-19T13:37:47Z",
      155
+    ],
+    [
+     "2026-12-19T17:52:26Z",
+     150
     ]
    ],
-   "slots": 155,
+   "slots": 150,
    "title": "Nutrition & Dietary Habits Annotator"
   },
   "list_AAABomJQymz9a66E9gZLZp4Z": {
