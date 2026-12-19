@@ -4942,9 +4942,14 @@
     [
      "2026-12-08T20:42:31Z",
      24
+    ],
+    [
+     "2026-12-19T23:35:33Z",
+     90
     ]
    ],
-   "slots": 24,
+   "slots": 90,
+   "slots_before": 24,
    "title": "General Physician"
   },
   "list_AAABoSaogGy2NBr71LpJgrqO": {
@@ -5607,10 +5612,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-14T10:06:45Z",
-     4577
-    ],
-    [
      "2026-12-15T07:34:43Z",
      4503
     ],
@@ -5685,9 +5686,13 @@
     [
      "2026-12-19T20:43:58Z",
      3293
+    ],
+    [
+     "2026-12-19T23:35:33Z",
+     3274
     ]
    ],
-   "slots": 3293,
+   "slots": 3274,
    "slots_before": 4654,
    "title": "Retail Trader"
   },
@@ -5774,9 +5779,14 @@
     [
      "2026-12-08T05:44:22Z",
      29
+    ],
+    [
+     "2026-12-19T23:35:33Z",
+     50
     ]
    ],
-   "slots": 29,
+   "slots": 50,
+   "slots_before": 29,
    "title": "Psychiatrist"
   },
   "list_AAABoWtv69DhD_Gd84dDAocK": {
@@ -5810,9 +5820,14 @@
     [
      "2026-11-24T03:40:39Z",
      32
+    ],
+    [
+     "2026-12-19T23:35:33Z",
+     40
     ]
    ],
-   "slots": 32,
+   "slots": 40,
+   "slots_before": 32,
    "title": "Geriatrician"
   },
   "list_AAABoWtv9pI6MJtsV35ELp_E": {
@@ -5858,9 +5873,14 @@
     [
      "2026-12-05T12:24:47Z",
      36
+    ],
+    [
+     "2026-12-19T23:35:33Z",
+     50
     ]
    ],
-   "slots": 36,
+   "slots": 50,
+   "slots_before": 36,
    "title": "Otolaryngologist (ENT)"
   },
   "list_AAABoWtwCj4E5CDOjQ1KxL5m": {
@@ -5922,9 +5942,14 @@
     [
      "2026-12-07T09:09:47Z",
      32
+    ],
+    [
+     "2026-12-19T23:35:33Z",
+     50
     ]
    ],
-   "slots": 32,
+   "slots": 50,
+   "slots_before": 32,
    "title": "Ophthalmologist"
   },
   "list_AAABoWtwGWHBJHEIwBFOP4OG": {
@@ -5978,9 +6003,14 @@
     [
      "2026-12-05T18:12:14Z",
      31
+    ],
+    [
+     "2026-12-19T23:35:33Z",
+     50
     ]
    ],
-   "slots": 31,
+   "slots": 50,
+   "slots_before": 31,
    "title": "Endocrinologist"
   },
   "list_AAABoWtwJGwIgnnW9BdOwaZX": {
@@ -6038,9 +6068,14 @@
     [
      "2026-12-07T17:54:02Z",
      22
+    ],
+    [
+     "2026-12-19T23:35:33Z",
+     40
     ]
    ],
-   "slots": 22,
+   "slots": 40,
+   "slots_before": 22,
    "title": "Infectious Disease Physician"
   },
   "list_AAABoWtwOLHV8_xCHd5M26Cl": {
@@ -6090,9 +6125,14 @@
     [
      "2026-12-16T03:07:35Z",
      29
+    ],
+    [
+     "2026-12-19T23:35:33Z",
+     50
     ]
    ],
-   "slots": 29,
+   "slots": 50,
+   "slots_before": 29,
    "title": "Nephrologist"
   },
   "list_AAABoWtwTAuXPK49ZE5BY6j1": {
@@ -6138,9 +6178,14 @@
     [
      "2026-12-04T17:23:28Z",
      33
+    ],
+    [
+     "2026-12-19T23:35:33Z",
+     50
     ]
    ],
-   "slots": 33,
+   "slots": 50,
+   "slots_before": 33,
    "title": "Rheumatologist"
   },
   "list_AAABoWtwVok0kLHc4h5Gp7qo": {
@@ -6194,9 +6239,14 @@
     [
      "2026-11-27T21:23:03Z",
      33
+    ],
+    [
+     "2026-12-19T23:35:33Z",
+     50
     ]
    ],
-   "slots": 33,
+   "slots": 50,
+   "slots_before": 33,
    "title": "Neurologist"
   },
   "list_AAABoWtwYkSInwja94FDHa0o": {
@@ -6278,9 +6328,14 @@
     [
      "2026-12-07T21:28:08Z",
      24
+    ],
+    [
+     "2026-12-19T23:35:33Z",
+     50
     ]
    ],
-   "slots": 24,
+   "slots": 50,
+   "slots_before": 24,
    "title": "Obstetrician-Gynecologist (OB/GYN)"
   },
   "list_AAABoWtwdnkg16LT79ZPDawT": {
@@ -6358,9 +6413,14 @@
     [
      "2026-11-27T21:23:03Z",
      22
+    ],
+    [
+     "2026-12-19T23:35:33Z",
+     50
     ]
    ],
-   "slots": 22,
+   "slots": 50,
+   "slots_before": 22,
    "title": "Critical Care Physician"
   },
   "list_AAABoWtwgexs-u2gvjVJi7wH": {
@@ -6450,9 +6510,14 @@
     [
      "2026-12-07T23:32:26Z",
      16
+    ],
+    [
+     "2026-12-19T23:35:33Z",
+     50
     ]
    ],
-   "slots": 16,
+   "slots": 50,
+   "slots_before": 16,
    "title": "General Surgeon"
   },
   "list_AAABoWtwjZ8YPP1X8zpPf7U3": {
@@ -6471,10 +6536,6 @@
    "rate_min": 275.0,
    "reopen_count": 1,
    "slot_hist": [
-    [
-     "2026-11-18T00:59:12Z",
-     36
-    ],
     [
      "2026-11-18T08:07:17Z",
      35
@@ -6550,9 +6611,14 @@
     [
      "2026-12-04T17:23:28Z",
      16
+    ],
+    [
+     "2026-12-19T23:35:33Z",
+     50
     ]
    ],
-   "slots": 16,
+   "slots": 50,
+   "slots_before": 16,
    "title": "Dermatologist"
   },
   "list_AAABoWtwmMBbLnGYAPFKNLAQ": {
@@ -6634,26 +6700,31 @@
     [
      "2026-12-08T14:52:29Z",
      15
+    ],
+    [
+     "2026-12-19T23:35:33Z",
+     40
     ]
    ],
-   "slots": 15,
+   "slots": 40,
+   "slots_before": 15,
    "title": "Orthopedic Surgeon"
   },
   "list_AAABoWtwpFEaRuHYqcNK6KyX": {
-   "active": false,
+   "active": true,
    "category": "Medicine",
-   "closed_at": "2026-11-26T22:32:40Z",
+   "closed_at": null,
    "commitment": "hourly",
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABoWtwpFEaRuHYqcNK6KyX",
    "location": "Remote",
-   "low_alerted": true,
-   "misses": 2,
+   "low_alerted": false,
+   "misses": 0,
    "posted": "2026-10-24T01:05:06",
    "rate_freq": "hourly",
    "rate_max": 350.0,
    "rate_min": 350.0,
-   "reopen_count": 1,
+   "reopen_count": 2,
    "slot_hist": [
     [
      "2026-11-17T20:28:24Z",
@@ -6736,24 +6807,24 @@
      1
     ]
    ],
-   "slots": 1,
+   "slots": 40,
    "title": "Anesthesiologist"
   },
   "list_AAABoWtwvCp5G7Swt0JDu7wl": {
-   "active": false,
+   "active": true,
    "category": "Medicine",
-   "closed_at": "2026-12-04T18:21:34Z",
+   "closed_at": null,
    "commitment": "hourly",
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABoWtwvCp5G7Swt0JDu7wl",
    "location": "Remote",
-   "low_alerted": true,
-   "misses": 2,
+   "low_alerted": false,
+   "misses": 0,
    "posted": "2026-10-24T01:05:12",
    "rate_freq": "hourly",
    "rate_max": 350.0,
    "rate_min": 350.0,
-   "reopen_count": 1,
+   "reopen_count": 2,
    "slot_hist": [
     [
      "2026-11-13T13:47:49Z",
@@ -6836,7 +6907,7 @@
      2
     ]
    ],
-   "slots": 2,
+   "slots": 50,
    "title": "Cardiologist"
   },
   "list_AAABoWtwzY78zzncm-FELrjZ": {
@@ -6906,9 +6977,14 @@
     [
      "2026-12-13T03:00:08Z",
      30
+    ],
+    [
+     "2026-12-19T23:35:33Z",
+     50
     ]
    ],
-   "slots": 30,
+   "slots": 50,
+   "slots_before": 30,
    "title": "Radiologist"
   },
   "list_AAABoX8yFU3zRlBRS-lJBaPO": {
@@ -14089,9 +14165,13 @@
     [
      "2026-12-19T20:43:58Z",
      107
+    ],
+    [
+     "2026-12-19T23:35:33Z",
+     104
     ]
    ],
-   "slots": 107,
+   "slots": 104,
    "title": "Health Coach Annotator"
   },
   "list_AAABomJQ9ep0RTbr6S1DbKbJ": {
@@ -14183,9 +14263,13 @@
     [
      "2026-12-19T20:43:58Z",
      146
+    ],
+    [
+     "2026-12-19T23:35:33Z",
+     145
     ]
    ],
-   "slots": 146,
+   "slots": 145,
    "title": "Nutrition & Dietary Habits Annotator"
   },
   "list_AAABomJQymz9a66E9gZLZp4Z": {
@@ -14214,9 +14298,13 @@
     [
      "2026-12-18T15:17:43Z",
      95
+    ],
+    [
+     "2026-12-19T23:35:33Z",
+     94
     ]
    ],
-   "slots": 95,
+   "slots": 94,
    "title": "Sleep Annotator"
   },
   "list_AAABomLwFrz2T7Zz35JM4oQz": {
