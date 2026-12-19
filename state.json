@@ -439,7 +439,13 @@
    "rate_max": 100.0,
    "rate_min": 50.0,
    "reopen_count": 1,
-   "slots": 4,
+   "slot_hist": [
+    [
+     "2026-12-19T07:46:05Z",
+     3
+    ]
+   ],
+   "slots": 3,
    "title": "Voice Actor: CX Agent Voice Cloning (Australian English)"
   },
   "list_AAABn7QFFl-KZetwbZ5BB6R1": {
@@ -5597,10 +5603,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-13T03:00:08Z",
-     4659
-    ],
-    [
      "2026-12-13T04:45:35Z",
      4654
     ],
@@ -5675,9 +5677,13 @@
     [
      "2026-12-19T02:03:19Z",
      3428
+    ],
+    [
+     "2026-12-19T07:46:05Z",
+     3397
     ]
    ],
-   "slots": 3428,
+   "slots": 3397,
    "slots_before": 4654,
    "title": "Retail Trader"
   },
@@ -13837,9 +13843,13 @@
     [
      "2026-12-18T19:49:34Z",
      26
+    ],
+    [
+     "2026-12-19T07:46:05Z",
+     25
     ]
    ],
-   "slots": 26,
+   "slots": 25,
    "title": "Security Researcher"
   },
   "list_AAABolIOBRxsjrbK1uFLzqXr": {
@@ -14051,9 +14061,13 @@
     [
      "2026-12-19T02:03:19Z",
      116
+    ],
+    [
+     "2026-12-19T07:46:05Z",
+     115
     ]
    ],
-   "slots": 116,
+   "slots": 115,
    "title": "Health Coach Annotator"
   },
   "list_AAABomJQ9ep0RTbr6S1DbKbJ": {
@@ -14125,9 +14139,13 @@
     [
      "2026-12-19T02:03:19Z",
      157
+    ],
+    [
+     "2026-12-19T07:46:05Z",
+     156
     ]
    ],
-   "slots": 157,
+   "slots": 156,
    "title": "Nutrition & Dietary Habits Annotator"
   },
   "list_AAABomJQymz9a66E9gZLZp4Z": {
