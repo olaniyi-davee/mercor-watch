@@ -5607,10 +5607,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-13T22:27:30Z",
-     4596
-    ],
-    [
      "2026-12-14T10:06:45Z",
      4577
     ],
@@ -5685,9 +5681,13 @@
     [
      "2026-12-19T17:52:26Z",
      3316
+    ],
+    [
+     "2026-12-19T20:43:58Z",
+     3293
     ]
    ],
-   "slots": 3316,
+   "slots": 3293,
    "slots_before": 4654,
    "title": "Retail Trader"
   },
@@ -13855,9 +13855,13 @@
     [
      "2026-12-19T13:37:47Z",
      24
+    ],
+    [
+     "2026-12-19T20:43:58Z",
+     23
     ]
    ],
-   "slots": 24,
+   "slots": 23,
    "title": "Security Researcher"
   },
   "list_AAABolIOBRxsjrbK1uFLzqXr": {
@@ -14081,9 +14085,13 @@
     [
      "2026-12-19T17:52:26Z",
      110
+    ],
+    [
+     "2026-12-19T20:43:58Z",
+     107
     ]
    ],
-   "slots": 110,
+   "slots": 107,
    "title": "Health Coach Annotator"
   },
   "list_AAABomJQ9ep0RTbr6S1DbKbJ": {
@@ -14171,9 +14179,13 @@
     [
      "2026-12-19T17:52:26Z",
      150
+    ],
+    [
+     "2026-12-19T20:43:58Z",
+     146
     ]
    ],
-   "slots": 150,
+   "slots": 146,
    "title": "Nutrition & Dietary Habits Annotator"
   },
   "list_AAABomJQymz9a66E9gZLZp4Z": {
