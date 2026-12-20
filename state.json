@@ -3391,14 +3391,14 @@
    "title": "Survey Research & Consumer Insights Expert"
   },
   "list_AAABoJf7our4yArt1RZFnIec": {
-   "active": true,
+   "active": false,
    "category": "Data Analysis",
-   "closed_at": null,
+   "closed_at": "2026-12-20T14:42:18Z",
    "commitment": "hourly",
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABoJf7our4yArt1RZFnIec",
    "location": "United States",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-09-12T23:37:26",
    "rate_freq": "hourly",
    "rate_max": 100.0,
@@ -3408,14 +3408,14 @@
    "title": "Excel Expert — General"
   },
   "list_AAABoJf8KuWQJj-RjEBPibPw": {
-   "active": true,
+   "active": false,
    "category": "Finance",
-   "closed_at": null,
+   "closed_at": "2026-12-20T14:42:18Z",
    "commitment": "hourly",
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABoJf8KuWQJj-RjEBPibPw",
    "location": "United States",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-09-12T23:38:01",
    "rate_freq": "hourly",
    "rate_max": 100.0,
@@ -5612,10 +5612,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-16T14:13:06Z",
-     4287
-    ],
-    [
      "2026-12-16T22:13:27Z",
      4160
     ],
@@ -5690,9 +5686,13 @@
     [
      "2026-12-20T08:24:13Z",
      3282
+    ],
+    [
+     "2026-12-20T14:42:18Z",
+     3265
     ]
    ],
-   "slots": 3282,
+   "slots": 3265,
    "slots_before": 3274,
    "title": "Retail Trader"
   },
@@ -14177,9 +14177,13 @@
     [
      "2026-12-20T08:24:13Z",
      92
+    ],
+    [
+     "2026-12-20T14:42:18Z",
+     87
     ]
    ],
-   "slots": 92,
+   "slots": 87,
    "title": "Health Coach Annotator"
   },
   "list_AAABomJQ9ep0RTbr6S1DbKbJ": {
