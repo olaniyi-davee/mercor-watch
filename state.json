@@ -323,10 +323,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-11-19T19:41:28Z",
-     7903
-    ],
-    [
      "2026-11-19T23:00:00Z",
      7904
     ],
@@ -401,9 +397,13 @@
     [
      "2026-12-19T17:52:26Z",
      7924
+    ],
+    [
+     "2026-12-20T02:19:11Z",
+     7925
     ]
    ],
-   "slots": 7924,
+   "slots": 7925,
    "slots_before": 7914,
    "title": "Stanford Youth Study — US Parents & Kids (Age 9–13)"
   },
@@ -4876,7 +4876,7 @@
    "id": "list_AAABoRnCSK6MhF7a8UVK85GA",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-10-08T04:25:25",
    "rate_freq": "hourly",
    "rate_max": 150.0,
@@ -5612,10 +5612,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-15T07:34:43Z",
-     4503
-    ],
-    [
      "2026-12-16T03:07:35Z",
      4430
     ],
@@ -5690,10 +5686,14 @@
     [
      "2026-12-19T23:35:33Z",
      3274
+    ],
+    [
+     "2026-12-20T02:19:11Z",
+     3296
     ]
    ],
-   "slots": 3274,
-   "slots_before": 4654,
+   "slots": 3296,
+   "slots_before": 3274,
    "title": "Retail Trader"
   },
   "list_AAABoWtv330pzH8496dGyKTt": {
@@ -5705,7 +5705,7 @@
    "id": "list_AAABoWtv330pzH8496dGyKTt",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-10-24T01:04:16",
    "rate_freq": "hourly",
    "rate_max": 150.0,
@@ -5798,7 +5798,7 @@
    "id": "list_AAABoWtv69DhD_Gd84dDAocK",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-10-24T01:04:19",
    "rate_freq": "hourly",
    "rate_max": 150.0,
@@ -5839,7 +5839,7 @@
    "id": "list_AAABoWtv9pI6MJtsV35ELp_E",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-10-24T01:04:22",
    "rate_freq": "hourly",
    "rate_max": 150.0,
@@ -5892,7 +5892,7 @@
    "id": "list_AAABoWtwCj4E5CDOjQ1KxL5m",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-10-24T01:04:27",
    "rate_freq": "hourly",
    "rate_max": 175.0,
@@ -5961,7 +5961,7 @@
    "id": "list_AAABoWtwGWHBJHEIwBFOP4OG",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-10-24T01:04:31",
    "rate_freq": "hourly",
    "rate_max": 200.0,
@@ -6022,7 +6022,7 @@
    "id": "list_AAABoWtwJGwIgnnW9BdOwaZX",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-10-24T01:04:33",
    "rate_freq": "hourly",
    "rate_max": 200.0,
@@ -6087,7 +6087,7 @@
    "id": "list_AAABoWtwOLHV8_xCHd5M26Cl",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-10-24T01:04:39",
    "rate_freq": "hourly",
    "rate_max": 200.0,
@@ -6144,7 +6144,7 @@
    "id": "list_AAABoWtwTAuXPK49ZE5BY6j1",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-10-24T01:04:44",
    "rate_freq": "hourly",
    "rate_max": 200.0,
@@ -6197,7 +6197,7 @@
    "id": "list_AAABoWtwVok0kLHc4h5Gp7qo",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-10-24T01:04:46",
    "rate_freq": "hourly",
    "rate_max": 200.0,
@@ -6258,7 +6258,7 @@
    "id": "list_AAABoWtwYkSInwja94FDHa0o",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-10-24T01:04:49",
    "rate_freq": "hourly",
    "rate_max": 200.0,
@@ -6347,7 +6347,7 @@
    "id": "list_AAABoWtwdnkg16LT79ZPDawT",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-10-24T01:04:54",
    "rate_freq": "hourly",
    "rate_max": 200.0,
@@ -6432,7 +6432,7 @@
    "id": "list_AAABoWtwgexs-u2gvjVJi7wH",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-10-24T01:04:57",
    "rate_freq": "hourly",
    "rate_max": 200.0,
@@ -6529,7 +6529,7 @@
    "id": "list_AAABoWtwjZ8YPP1X8zpPf7U3",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-10-24T01:05:00",
    "rate_freq": "hourly",
    "rate_max": 275.0,
@@ -6630,7 +6630,7 @@
    "id": "list_AAABoWtwmMBbLnGYAPFKNLAQ",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-10-24T01:05:03",
    "rate_freq": "hourly",
    "rate_max": 350.0,
@@ -6719,7 +6719,7 @@
    "id": "list_AAABoWtwpFEaRuHYqcNK6KyX",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-10-24T01:05:06",
    "rate_freq": "hourly",
    "rate_max": 350.0,
@@ -6819,7 +6819,7 @@
    "id": "list_AAABoWtwvCp5G7Swt0JDu7wl",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-10-24T01:05:12",
    "rate_freq": "hourly",
    "rate_max": 350.0,
@@ -6919,7 +6919,7 @@
    "id": "list_AAABoWtwzY78zzncm-FELrjZ",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-10-24T01:05:17",
    "rate_freq": "hourly",
    "rate_max": 350.0,
@@ -14169,9 +14169,13 @@
     [
      "2026-12-19T23:35:33Z",
      104
+    ],
+    [
+     "2026-12-20T02:19:11Z",
+     94
     ]
    ],
-   "slots": 104,
+   "slots": 94,
    "title": "Health Coach Annotator"
   },
   "list_AAABomJQ9ep0RTbr6S1DbKbJ": {
@@ -14267,9 +14271,13 @@
     [
      "2026-12-19T23:35:33Z",
      145
+    ],
+    [
+     "2026-12-20T02:19:11Z",
+     142
     ]
    ],
-   "slots": 145,
+   "slots": 142,
    "title": "Nutrition & Dietary Habits Annotator"
   },
   "list_AAABomJQymz9a66E9gZLZp4Z": {
@@ -14302,9 +14310,13 @@
     [
      "2026-12-19T23:35:33Z",
      94
+    ],
+    [
+     "2026-12-20T02:19:11Z",
+     93
     ]
    ],
-   "slots": 94,
+   "slots": 93,
    "title": "Sleep Annotator"
   },
   "list_AAABomLwFrz2T7Zz35JM4oQz": {
