@@ -5612,10 +5612,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-17T19:51:25Z",
-     3795
-    ],
-    [
      "2026-12-17T23:16:52Z",
      3785
     ],
@@ -5690,9 +5686,13 @@
     [
      "2026-12-21T07:13:20Z",
      3240
+    ],
+    [
+     "2026-12-21T16:53:57Z",
+     3215
     ]
    ],
-   "slots": 3240,
+   "slots": 3215,
    "slots_before": 3274,
    "title": "Retail Trader"
   },
@@ -8571,32 +8571,37 @@
     [
      "2026-11-22T17:13:27Z",
      8
+    ],
+    [
+     "2026-12-21T16:53:57Z",
+     10
     ]
    ],
-   "slots": 8,
+   "slots": 10,
    "title": "Insurance Agency Operations & Finance Leader – Paid Research Interview"
   },
   "list_AAABod-ca4v5KkTthCZGF5LM": {
-   "active": false,
+   "active": true,
    "category": "Business Operations",
-   "closed_at": "2026-11-20T22:48:52Z",
+   "closed_at": null,
    "commitment": "task-based",
    "first_seen": "2026-11-15T16:27:22Z",
    "id": "list_AAABod-ca4v5KkTthCZGF5LM",
    "location": "United States",
-   "misses": 2,
+   "low_alerted": false,
+   "misses": 0,
    "posted": "2026-11-15T14:28:53",
    "rate_freq": "per-task",
    "rate_max": 380.0,
    "rate_min": 380.0,
-   "reopen_count": 0,
+   "reopen_count": 1,
    "slot_hist": [
     [
      "2026-11-19T19:41:28Z",
      1
     ]
    ],
-   "slots": 1,
+   "slots": 2,
    "title": "Insurance Agency Service / Account Management Lead – Paid Research Interview"
   },
   "list_AAABod-cr6QtycCt_RVO8K85": {
@@ -8607,7 +8612,7 @@
    "first_seen": "2026-11-15T16:27:22Z",
    "id": "list_AAABod-cr6QtycCt_RVO8K85",
    "location": "United States",
-   "low_alerted": true,
+   "low_alerted": false,
    "misses": 0,
    "posted": "2026-11-15T14:29:10",
    "rate_freq": "hourly",
@@ -8630,9 +8635,14 @@
     [
      "2026-11-23T16:10:17Z",
      4
+    ],
+    [
+     "2026-12-21T16:53:57Z",
+     10
     ]
    ],
-   "slots": 4,
+   "slots": 10,
+   "slots_before": 4,
    "title": "Insurance Agency Software Survey – 10 Minutes, Paid"
   },
   "list_AAABod-dElqtLbA4E_dJTov0": {
@@ -8643,7 +8653,7 @@
    "first_seen": "2026-11-15T16:27:22Z",
    "id": "list_AAABod-dElqtLbA4E_dJTov0",
    "location": "United States",
-   "low_alerted": true,
+   "low_alerted": false,
    "misses": 0,
    "posted": "2026-11-15T14:29:35",
    "rate_freq": "per-task",
@@ -8674,9 +8684,14 @@
     [
      "2026-11-24T20:21:38Z",
      1
+    ],
+    [
+     "2026-12-21T16:53:57Z",
+     7
     ]
    ],
-   "slots": 1,
+   "slots": 7,
+   "slots_before": 1,
    "title": "Independent Insurance Agency Owner / Principal – Paid Research Interview"
   },
   "list_AAABod-dMPPOOMe1VJBKc7YT": {
@@ -8701,9 +8716,13 @@
     [
      "2026-11-24T20:21:38Z",
      1
+    ],
+    [
+     "2026-12-21T16:53:57Z",
+     3
     ]
    ],
-   "slots": 1,
+   "slots": 3,
    "title": "Agency Management System Administrator / Technology Lead – Paid Research Interview"
   },
   "list_AAABod-dVhq8uhqw5KVE3ZQJ": {
@@ -8728,9 +8747,13 @@
     [
      "2026-11-23T16:10:17Z",
      1
+    ],
+    [
+     "2026-12-21T16:53:57Z",
+     3
     ]
    ],
-   "slots": 1,
+   "slots": 3,
    "title": "Insurance Agency Group / PE Integration & Systems Lead – Paid Research Interview"
   },
   "list_AAABod-ddE8TIdVeFnNC-5qt": {
@@ -14115,10 +14138,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-12-17T19:51:25Z",
-     149
-    ],
-    [
      "2026-12-17T23:16:52Z",
      143
     ],
@@ -14193,9 +14212,13 @@
     [
      "2026-12-21T07:13:20Z",
      75
+    ],
+    [
+     "2026-12-21T16:53:57Z",
+     69
     ]
    ],
-   "slots": 75,
+   "slots": 69,
    "title": "Health Coach Annotator"
   },
   "list_AAABomJQ9ep0RTbr6S1DbKbJ": {
@@ -14237,6 +14260,7 @@
    "first_seen": "2026-12-17T02:29:30Z",
    "id": "list_AAABomJQty7Xv2lfRaJP_5r-",
    "location": "Remote",
+   "low_alerted": false,
    "misses": 0,
    "posted": "2026-12-10T23:36:27",
    "rate_freq": "hourly",
@@ -14319,9 +14343,14 @@
     [
      "2026-12-21T07:13:20Z",
      127
+    ],
+    [
+     "2026-12-21T16:53:57Z",
+     154
     ]
    ],
-   "slots": 127,
+   "slots": 154,
+   "slots_before": 127,
    "title": "Nutrition & Dietary Habits Annotator"
   },
   "list_AAABomJQymz9a66E9gZLZp4Z": {
@@ -14417,7 +14446,7 @@
    "first_seen": "2026-12-12T02:34:29Z",
    "id": "list_AAABomgRF59flVqLTIFJi5oc",
    "location": "Remote (worldwide)",
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-12-12T02:24:40",
    "rate_freq": "one-time",
    "rate_max": 20.0,
