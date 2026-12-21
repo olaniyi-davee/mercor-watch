@@ -323,10 +323,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-11-19T23:00:00Z",
-     7904
-    ],
-    [
      "2026-11-20T01:39:09Z",
      7905
     ],
@@ -401,9 +397,13 @@
     [
      "2026-12-20T02:19:11Z",
      7925
+    ],
+    [
+     "2026-12-21T23:22:30Z",
+     7926
     ]
    ],
-   "slots": 7925,
+   "slots": 7926,
    "slots_before": 7914,
    "title": "Stanford Youth Study — US Parents & Kids (Age 9–13)"
   },
@@ -5612,10 +5612,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-17T23:16:52Z",
-     3785
-    ],
-    [
      "2026-12-18T02:26:48Z",
      3737
     ],
@@ -5690,9 +5686,13 @@
     [
      "2026-12-21T16:53:57Z",
      3215
+    ],
+    [
+     "2026-12-21T23:22:30Z",
+     3197
     ]
    ],
-   "slots": 3215,
+   "slots": 3197,
    "slots_before": 3274,
    "title": "Retail Trader"
   },
@@ -7886,19 +7886,20 @@
    "title": "Loan Underwriter / Loan Officer — Paid Research Survey (US)"
   },
   "list_AAABoaeNrWp59rmBuyZIepKI": {
-   "active": false,
+   "active": true,
    "category": "Business Operations",
-   "closed_at": "2026-12-12T09:58:41Z",
+   "closed_at": null,
    "commitment": "hourly",
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABoaeNrWp59rmBuyZIepKI",
    "location": "Remote (US)",
-   "misses": 2,
+   "low_alerted": false,
+   "misses": 0,
    "posted": "2026-11-04T17:14:02",
    "rate_freq": "hourly",
    "rate_max": 65.0,
    "rate_min": 65.0,
-   "reopen_count": 0,
+   "reopen_count": 1,
    "slot_hist": [
     [
      "2026-11-13T08:45:26Z",
@@ -7909,7 +7910,7 @@
      14
     ]
    ],
-   "slots": 14,
+   "slots": 13,
    "title": "Lifestyle & Travel Concierge Expert"
   },
   "list_AAABoakxrPXaSjQJyZVELrab": {
@@ -13844,6 +13845,7 @@
    "first_seen": "2026-12-17T02:29:30Z",
    "id": "list_AAABokPO4swzUfNZnbtJBZ7Q",
    "location": "Remote",
+   "low_alerted": false,
    "misses": 0,
    "posted": "2026-12-05T01:26:02",
    "rate_freq": "hourly",
@@ -13854,9 +13856,14 @@
     [
      "2026-12-17T15:24:44Z",
      12
+    ],
+    [
+     "2026-12-21T23:22:30Z",
+     15
     ]
    ],
-   "slots": 12,
+   "slots": 15,
+   "slots_before": 12,
    "title": "Weaving Drafts Expert"
   },
   "list_AAABokUrOdeP5HgYNCNHjICh": {
@@ -13962,9 +13969,13 @@
     [
      "2026-12-20T18:53:22Z",
      22
+    ],
+    [
+     "2026-12-21T23:22:30Z",
+     21
     ]
    ],
-   "slots": 22,
+   "slots": 21,
    "title": "Security Researcher"
   },
   "list_AAABolIOBRxsjrbK1uFLzqXr": {
@@ -14138,10 +14149,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-12-17T23:16:52Z",
-     143
-    ],
-    [
      "2026-12-18T02:26:48Z",
      138
     ],
@@ -14216,9 +14223,13 @@
     [
      "2026-12-21T16:53:57Z",
      69
+    ],
+    [
+     "2026-12-21T23:22:30Z",
+     59
     ]
    ],
-   "slots": 69,
+   "slots": 59,
    "title": "Health Coach Annotator"
   },
   "list_AAABomJQ9ep0RTbr6S1DbKbJ": {
@@ -14268,10 +14279,6 @@
    "rate_min": 70.0,
    "reopen_count": 0,
    "slot_hist": [
-    [
-     "2026-12-17T19:51:25Z",
-     180
-    ],
     [
      "2026-12-17T23:16:52Z",
      178
@@ -14347,9 +14354,13 @@
     [
      "2026-12-21T16:53:57Z",
      154
+    ],
+    [
+     "2026-12-21T23:22:30Z",
+     142
     ]
    ],
-   "slots": 154,
+   "slots": 142,
    "slots_before": 127,
    "title": "Nutrition & Dietary Habits Annotator"
   },
@@ -14399,9 +14410,13 @@
     [
      "2026-12-21T01:10:05Z",
      90
+    ],
+    [
+     "2026-12-21T23:22:30Z",
+     89
     ]
    ],
-   "slots": 90,
+   "slots": 89,
    "title": "Sleep Annotator"
   },
   "list_AAABomLwFrz2T7Zz35JM4oQz": {
@@ -14439,14 +14454,14 @@
    "title": "Clinician (Internal Medicine / Family Medicine)"
   },
   "list_AAABomgRF59flVqLTIFJi5oc": {
-   "active": true,
+   "active": false,
    "category": null,
-   "closed_at": null,
+   "closed_at": "2026-12-21T23:22:30Z",
    "commitment": "task-based",
    "first_seen": "2026-12-12T02:34:29Z",
    "id": "list_AAABomgRF59flVqLTIFJi5oc",
    "location": "Remote (worldwide)",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-12-12T02:24:40",
    "rate_freq": "one-time",
    "rate_max": 20.0,
