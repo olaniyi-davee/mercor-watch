@@ -323,10 +323,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-11-20T18:32:32Z",
-     7906
-    ],
-    [
      "2026-11-21T13:13:53Z",
      7907
     ],
@@ -401,9 +397,13 @@
     [
      "2026-12-22T11:23:38Z",
      7927
+    ],
+    [
+     "2026-12-22T18:05:08Z",
+     7928
     ]
    ],
-   "slots": 7927,
+   "slots": 7928,
    "slots_before": 7914,
    "title": "Stanford Youth Study — US Parents & Kids (Age 9–13)"
   },
@@ -3867,14 +3867,14 @@
    "title": "Application Users - Linux Ubuntu 24.04 Expert - Professionals"
   },
   "list_AAABoKG68a2Ye1PiakdPq7FS": {
-   "active": true,
+   "active": false,
    "category": "Language and Audio",
-   "closed_at": null,
+   "closed_at": "2026-12-22T18:05:08Z",
    "commitment": "hourly",
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABoKG68a2Ye1PiakdPq7FS",
    "location": "Remote — preferred: United States",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-09-14T21:02:58",
    "rate_freq": "hourly",
    "rate_max": 25.0,
@@ -3884,14 +3884,14 @@
    "title": "Audiobook QA Expert — English (US)"
   },
   "list_AAABoKG77n0dWZQMP1JKvIXg": {
-   "active": true,
+   "active": false,
    "category": "Language and Audio",
-   "closed_at": null,
+   "closed_at": "2026-12-22T18:05:08Z",
    "commitment": "hourly",
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABoKG77n0dWZQMP1JKvIXg",
    "location": "Remote — preferred: Netherlands",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-09-14T21:04:03",
    "rate_freq": "hourly",
    "rate_max": 20.0,
@@ -3901,14 +3901,14 @@
    "title": "Audiobook QA Expert — Dutch"
   },
   "list_AAABoKG7GdqIa94EzktEJrTz": {
-   "active": true,
+   "active": false,
    "category": "Language and Audio",
-   "closed_at": null,
+   "closed_at": "2026-12-22T18:05:08Z",
    "commitment": "hourly",
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABoKG7GdqIa94EzktEJrTz",
    "location": "Remote — preferred: United States",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-09-14T21:03:09",
    "rate_freq": "hourly",
    "rate_max": 20.0,
@@ -3918,14 +3918,14 @@
    "title": "Audiobook QA Expert — Spanish (US)"
   },
   "list_AAABoKG7RuaQAsAF3hdC6ZVZ": {
-   "active": true,
+   "active": false,
    "category": "Language and Audio",
-   "closed_at": null,
+   "closed_at": "2026-12-22T18:05:08Z",
    "commitment": "hourly",
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABoKG7RuaQAsAF3hdC6ZVZ",
    "location": "Remote — preferred: France",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-09-14T21:03:20",
    "rate_freq": "hourly",
    "rate_max": 20.0,
@@ -3935,14 +3935,14 @@
    "title": "Audiobook QA Expert — French"
   },
   "list_AAABoKG7bkQv4SyfVepIvKZk": {
-   "active": true,
+   "active": false,
    "category": "Language and Audio",
-   "closed_at": null,
+   "closed_at": "2026-12-22T18:05:08Z",
    "commitment": "hourly",
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABoKG7bkQv4SyfVepIvKZk",
    "location": "Remote — preferred: Germany",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-09-14T21:03:30",
    "rate_freq": "hourly",
    "rate_max": 20.0,
@@ -3952,14 +3952,14 @@
    "title": "Audiobook QA Expert — German"
   },
   "list_AAABoKG7mYlTL1lmfwpBUruN": {
-   "active": true,
+   "active": false,
    "category": "Language and Audio",
-   "closed_at": null,
+   "closed_at": "2026-12-22T18:05:08Z",
    "commitment": "hourly",
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABoKG7mYlTL1lmfwpBUruN",
    "location": "Remote — preferred: Brazil",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-09-14T21:03:41",
    "rate_freq": "hourly",
    "rate_max": 20.0,
@@ -3969,14 +3969,14 @@
    "title": "Audiobook QA Expert — Portuguese (Brazil)"
   },
   "list_AAABoKG7xggAw8Psh2xKM4Zy": {
-   "active": true,
+   "active": false,
    "category": "Language and Audio",
-   "closed_at": null,
+   "closed_at": "2026-12-22T18:05:08Z",
    "commitment": "hourly",
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABoKG7xggAw8Psh2xKM4Zy",
    "location": "Remote — preferred: Portugal",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-09-14T21:03:53",
    "rate_freq": "hourly",
    "rate_max": 20.0,
@@ -3986,14 +3986,14 @@
    "title": "Audiobook QA Expert — Portuguese (Portugal)"
   },
   "list_AAABoKG8GjdxpvxX3XVCkpZ0": {
-   "active": true,
+   "active": false,
    "category": "Language and Audio",
-   "closed_at": null,
+   "closed_at": "2026-12-22T18:05:08Z",
    "commitment": "hourly",
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABoKG8GjdxpvxX3XVCkpZ0",
    "location": "Remote — preferred: Italy",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-09-14T21:04:14",
    "rate_freq": "hourly",
    "rate_max": 20.0,
@@ -5612,10 +5612,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-18T15:17:43Z",
-     3540
-    ],
-    [
      "2026-12-18T19:49:34Z",
      3494
     ],
@@ -5690,9 +5686,13 @@
     [
      "2026-12-22T11:23:38Z",
      3182
+    ],
+    [
+     "2026-12-22T18:05:08Z",
+     3155
     ]
    ],
-   "slots": 3182,
+   "slots": 3155,
    "slots_before": 3274,
    "title": "Retail Trader"
   },
@@ -14153,10 +14153,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-12-18T08:36:10Z",
-     137
-    ],
-    [
      "2026-12-18T15:17:43Z",
      136
     ],
@@ -14231,9 +14227,13 @@
     [
      "2026-12-22T11:23:38Z",
      57
+    ],
+    [
+     "2026-12-22T18:05:08Z",
+     55
     ]
    ],
-   "slots": 57,
+   "slots": 55,
    "title": "Health Coach Annotator"
   },
   "list_AAABomJQ9ep0RTbr6S1DbKbJ": {
@@ -14283,10 +14283,6 @@
    "rate_min": 70.0,
    "reopen_count": 0,
    "slot_hist": [
-    [
-     "2026-12-17T23:16:52Z",
-     178
-    ],
     [
      "2026-12-18T02:26:48Z",
      176
@@ -14362,9 +14358,13 @@
     [
      "2026-12-21T23:22:30Z",
      142
+    ],
+    [
+     "2026-12-22T18:05:08Z",
+     138
     ]
    ],
-   "slots": 142,
+   "slots": 138,
    "slots_before": 127,
    "title": "Nutrition & Dietary Habits Annotator"
   },
@@ -14418,9 +14418,13 @@
     [
      "2026-12-21T23:22:30Z",
      89
+    ],
+    [
+     "2026-12-22T18:05:08Z",
+     86
     ]
    ],
-   "slots": 89,
+   "slots": 86,
    "title": "Sleep Annotator"
   },
   "list_AAABomLwFrz2T7Zz35JM4oQz": {
