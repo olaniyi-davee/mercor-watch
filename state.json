@@ -323,10 +323,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-11-20T01:39:09Z",
-     7905
-    ],
-    [
      "2026-11-20T18:32:32Z",
      7906
     ],
@@ -401,9 +397,13 @@
     [
      "2026-12-21T23:22:30Z",
      7926
+    ],
+    [
+     "2026-12-22T11:23:38Z",
+     7927
     ]
    ],
-   "slots": 7926,
+   "slots": 7927,
    "slots_before": 7914,
    "title": "Stanford Youth Study — US Parents & Kids (Age 9–13)"
   },
@@ -3874,7 +3874,7 @@
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABoKG68a2Ye1PiakdPq7FS",
    "location": "Remote — preferred: United States",
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-09-14T21:02:58",
    "rate_freq": "hourly",
    "rate_max": 25.0,
@@ -3891,7 +3891,7 @@
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABoKG77n0dWZQMP1JKvIXg",
    "location": "Remote — preferred: Netherlands",
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-09-14T21:04:03",
    "rate_freq": "hourly",
    "rate_max": 20.0,
@@ -3908,7 +3908,7 @@
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABoKG7GdqIa94EzktEJrTz",
    "location": "Remote — preferred: United States",
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-09-14T21:03:09",
    "rate_freq": "hourly",
    "rate_max": 20.0,
@@ -3925,7 +3925,7 @@
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABoKG7RuaQAsAF3hdC6ZVZ",
    "location": "Remote — preferred: France",
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-09-14T21:03:20",
    "rate_freq": "hourly",
    "rate_max": 20.0,
@@ -3942,7 +3942,7 @@
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABoKG7bkQv4SyfVepIvKZk",
    "location": "Remote — preferred: Germany",
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-09-14T21:03:30",
    "rate_freq": "hourly",
    "rate_max": 20.0,
@@ -3959,7 +3959,7 @@
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABoKG7mYlTL1lmfwpBUruN",
    "location": "Remote — preferred: Brazil",
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-09-14T21:03:41",
    "rate_freq": "hourly",
    "rate_max": 20.0,
@@ -3976,7 +3976,7 @@
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABoKG7xggAw8Psh2xKM4Zy",
    "location": "Remote — preferred: Portugal",
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-09-14T21:03:53",
    "rate_freq": "hourly",
    "rate_max": 20.0,
@@ -3993,7 +3993,7 @@
    "first_seen": "2026-11-13T05:40:12Z",
    "id": "list_AAABoKG8GjdxpvxX3XVCkpZ0",
    "location": "Remote — preferred: Italy",
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-09-14T21:04:14",
    "rate_freq": "hourly",
    "rate_max": 20.0,
@@ -5612,10 +5612,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-18T08:36:10Z",
-     3626
-    ],
-    [
      "2026-12-18T15:17:43Z",
      3540
     ],
@@ -5690,9 +5686,13 @@
     [
      "2026-12-22T04:00:21Z",
      3196
+    ],
+    [
+     "2026-12-22T11:23:38Z",
+     3182
     ]
    ],
-   "slots": 3196,
+   "slots": 3182,
    "slots_before": 3274,
    "title": "Retail Trader"
   },
@@ -13973,9 +13973,13 @@
     [
      "2026-12-21T23:22:30Z",
      21
+    ],
+    [
+     "2026-12-22T11:23:38Z",
+     19
     ]
    ],
-   "slots": 21,
+   "slots": 19,
    "title": "Security Researcher"
   },
   "list_AAABolIOBRxsjrbK1uFLzqXr": {
@@ -14149,10 +14153,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-12-18T02:26:48Z",
-     138
-    ],
-    [
      "2026-12-18T08:36:10Z",
      137
     ],
@@ -14227,9 +14227,13 @@
     [
      "2026-12-21T23:22:30Z",
      59
+    ],
+    [
+     "2026-12-22T11:23:38Z",
+     57
     ]
    ],
-   "slots": 59,
+   "slots": 57,
    "title": "Health Coach Annotator"
   },
   "list_AAABomJQ9ep0RTbr6S1DbKbJ": {
@@ -14688,7 +14692,13 @@
    "rate_max": 180.0,
    "rate_min": 150.0,
    "reopen_count": 0,
-   "slots": 5,
+   "slot_hist": [
+    [
+     "2026-12-22T11:23:38Z",
+     3
+    ]
+   ],
+   "slots": 3,
    "title": "Finance, Tax, Audit & Consulting Professionals: AI Question Writing"
   },
   "list_AAABooYjH4lBRmU0URhPRb0q": {
