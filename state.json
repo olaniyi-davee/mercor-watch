@@ -5612,10 +5612,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-19T02:03:19Z",
-     3428
-    ],
-    [
      "2026-12-19T07:46:05Z",
      3397
     ],
@@ -5690,10 +5686,14 @@
     [
      "2026-12-23T03:03:16Z",
      3149
+    ],
+    [
+     "2026-12-23T09:49:17Z",
+     3152
     ]
    ],
-   "slots": 3149,
-   "slots_before": 3155,
+   "slots": 3152,
+   "slots_before": 3149,
    "title": "Retail Trader"
   },
   "list_AAABoWtv330pzH8496dGyKTt": {
@@ -10116,7 +10116,7 @@
    "first_seen": "2026-11-14T22:39:23Z",
    "id": "list_AAABodwhFg-ByligFaNMTbdJ",
    "location": "United States",
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-14T22:15:18",
    "rate_freq": "hourly",
    "rate_max": 100.0,
@@ -10133,7 +10133,7 @@
    "first_seen": "2026-11-14T22:39:23Z",
    "id": "list_AAABodwhJxxnEH_MCFZCbpsk",
    "location": "United States",
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-14T22:15:22",
    "rate_freq": "hourly",
    "rate_max": 100.0,
@@ -10150,7 +10150,7 @@
    "first_seen": "2026-11-14T22:39:23Z",
    "id": "list_AAABodwhNcs38ACc-CRIT5kC",
    "location": "United States",
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-14T22:15:26",
    "rate_freq": "hourly",
    "rate_max": 100.0,
@@ -10167,7 +10167,7 @@
    "first_seen": "2026-11-14T22:39:23Z",
    "id": "list_AAABodwhSO6KHR7Vl4tALZJa",
    "location": "United States",
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-14T22:15:31",
    "rate_freq": "hourly",
    "rate_max": 100.0,
@@ -10184,7 +10184,7 @@
    "first_seen": "2026-11-14T22:39:23Z",
    "id": "list_AAABodwhWFi4jOyOolVBaJGw",
    "location": "United States",
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-14T22:15:35",
    "rate_freq": "hourly",
    "rate_max": 100.0,
@@ -10201,7 +10201,7 @@
    "first_seen": "2026-11-14T22:39:23Z",
    "id": "list_AAABodwhbMXQuKR3sa9LBqVq",
    "location": "United States",
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-14T22:15:40",
    "rate_freq": "hourly",
    "rate_max": 100.0,
@@ -10613,20 +10613,20 @@
    "title": "Generalist for Queries Testing Vision"
   },
   "list_AAABofcbjQ5LWHBvliVGDo0S": {
-   "active": false,
+   "active": true,
    "category": "Software Engineering",
-   "closed_at": "2026-12-16T14:13:06Z",
+   "closed_at": null,
    "commitment": "hourly",
    "first_seen": "2026-12-08T05:44:22Z",
    "id": "list_AAABofcbjQ5LWHBvliVGDo0S",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 2,
+   "misses": 0,
    "posted": "2026-11-20T03:59:00",
    "rate_freq": "hourly",
    "rate_max": 140.0,
    "rate_min": 40.0,
-   "reopen_count": 0,
+   "reopen_count": 1,
    "slot_hist": [
     [
      "2026-12-10T16:20:54Z",
@@ -10709,25 +10709,25 @@
      439
     ]
    ],
-   "slots": 439,
+   "slots": 341,
    "slots_before": 613,
    "title": "Quant Trading & Market Analytics (Must own MacBook)"
   },
   "list_AAABofcbjXJZRlgupLdGTpgP": {
-   "active": false,
+   "active": true,
    "category": "Software Engineering",
-   "closed_at": "2026-12-16T14:13:06Z",
+   "closed_at": null,
    "commitment": "hourly",
    "first_seen": "2026-12-04T17:23:28Z",
    "id": "list_AAABofcbjXJZRlgupLdGTpgP",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 2,
+   "misses": 0,
    "posted": "2026-11-20T03:59:00",
    "rate_freq": "hourly",
    "rate_max": 140.0,
    "rate_min": 40.0,
-   "reopen_count": 1,
+   "reopen_count": 2,
    "slot_hist": [
     [
      "2026-12-10T16:20:54Z",
@@ -10810,25 +10810,25 @@
      286
     ]
    ],
-   "slots": 286,
+   "slots": 625,
    "slots_before": 327,
    "title": "Audio & Music Production (Must own MacBook)"
   },
   "list_AAABofcbjc-ERYffi41N_LGL": {
-   "active": false,
+   "active": true,
    "category": "Software Engineering",
-   "closed_at": "2026-12-16T03:07:35Z",
+   "closed_at": null,
    "commitment": "hourly",
    "first_seen": "2026-12-04T17:23:28Z",
    "id": "list_AAABofcbjc-ERYffi41N_LGL",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 2,
+   "misses": 0,
    "posted": "2026-11-20T03:59:00",
    "rate_freq": "hourly",
    "rate_max": 140.0,
    "rate_min": 40.0,
-   "reopen_count": 0,
+   "reopen_count": 1,
    "slot_hist": [
     [
      "2026-12-11T14:57:37Z",
@@ -10911,25 +10911,25 @@
      39
     ]
    ],
-   "slots": 39,
+   "slots": 131,
    "slots_before": 41,
    "title": "Game Dev, NFT/AR/VR & Game Art (Must own MacBook)"
   },
   "list_AAABofcbjf0kkd8nl9lPk7_M": {
-   "active": false,
+   "active": true,
    "category": "Software Engineering",
-   "closed_at": "2026-12-16T14:13:06Z",
+   "closed_at": null,
    "commitment": "hourly",
    "first_seen": "2026-12-08T05:44:22Z",
    "id": "list_AAABofcbjf0kkd8nl9lPk7_M",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 2,
+   "misses": 0,
    "posted": "2026-11-20T03:59:00",
    "rate_freq": "hourly",
    "rate_max": 140.0,
    "rate_min": 40.0,
-   "reopen_count": 0,
+   "reopen_count": 1,
    "slot_hist": [
     [
      "2026-12-11T17:57:13Z",
@@ -11012,25 +11012,25 @@
      4398
     ]
    ],
-   "slots": 4398,
+   "slots": 1528,
    "slots_before": 4299,
    "title": "Finance (Deal Rooms, Accounting, ERP & BI) (Must own MacBook)"
   },
   "list_AAABofcbjkdYncRWCDxIdJNr": {
-   "active": false,
+   "active": true,
    "category": "Software Engineering",
-   "closed_at": "2026-12-16T14:13:06Z",
+   "closed_at": null,
    "commitment": "hourly",
    "first_seen": "2026-11-28T20:17:02Z",
    "id": "list_AAABofcbjkdYncRWCDxIdJNr",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 2,
+   "misses": 0,
    "posted": "2026-11-20T03:59:00",
    "rate_freq": "hourly",
    "rate_max": 140.0,
    "rate_min": 40.0,
-   "reopen_count": 0,
+   "reopen_count": 1,
    "slot_hist": [
     [
      "2026-12-08T05:44:22Z",
@@ -11113,25 +11113,25 @@
      3042
     ]
    ],
-   "slots": 3042,
+   "slots": 38,
    "slots_before": 951,
    "title": "Quantum Computing (Algorithms, Error Correction, Circuits & Control) (Must own MacBook)"
   },
   "list_AAABofcbjm27drKp6eNLVJSx": {
-   "active": false,
+   "active": true,
    "category": "Software Engineering",
-   "closed_at": "2026-12-16T14:13:06Z",
+   "closed_at": null,
    "commitment": "hourly",
    "first_seen": "2026-12-08T05:44:22Z",
    "id": "list_AAABofcbjm27drKp6eNLVJSx",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 2,
+   "misses": 0,
    "posted": "2026-11-20T03:59:00",
    "rate_freq": "hourly",
    "rate_max": 140.0,
    "rate_min": 40.0,
-   "reopen_count": 0,
+   "reopen_count": 1,
    "slot_hist": [
     [
      "2026-12-11T19:03:59Z",
@@ -11214,25 +11214,25 @@
      3643
     ]
    ],
-   "slots": 3643,
+   "slots": 996,
    "slots_before": 3633,
    "title": "Creative, UI/UX & 3D Flagships (Must own MacBook)"
   },
   "list_AAABofcbjmitKQUACNFDIrEv": {
-   "active": false,
+   "active": true,
    "category": "Software Engineering",
-   "closed_at": "2026-12-16T14:13:06Z",
+   "closed_at": null,
    "commitment": "hourly",
    "first_seen": "2026-12-08T05:44:22Z",
    "id": "list_AAABofcbjmitKQUACNFDIrEv",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 2,
+   "misses": 0,
    "posted": "2026-11-20T03:59:00",
    "rate_freq": "hourly",
    "rate_max": 140.0,
    "rate_min": 40.0,
-   "reopen_count": 0,
+   "reopen_count": 1,
    "slot_hist": [
     [
      "2026-12-10T20:39:16Z",
@@ -11315,25 +11315,25 @@
      2069
     ]
    ],
-   "slots": 2069,
+   "slots": 676,
    "slots_before": 2401,
    "title": "Recursive Self-Improvement (RSI — ML / RL Research Eng) (Must own MacBook)"
   },
   "list_AAABofcbjnbKOW0Z6fBLnYxd": {
-   "active": false,
+   "active": true,
    "category": "Software Engineering",
-   "closed_at": "2026-12-16T14:13:06Z",
+   "closed_at": null,
    "commitment": "hourly",
    "first_seen": "2026-11-28T20:17:02Z",
    "id": "list_AAABofcbjnbKOW0Z6fBLnYxd",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 2,
+   "misses": 0,
    "posted": "2026-11-20T03:59:00",
    "rate_freq": "hourly",
    "rate_max": 140.0,
    "rate_min": 40.0,
-   "reopen_count": 1,
+   "reopen_count": 2,
    "slot_hist": [
     [
      "2026-12-10T16:20:54Z",
@@ -11416,25 +11416,25 @@
      1557
     ]
    ],
-   "slots": 1557,
+   "slots": 783,
    "slots_before": 1646,
    "title": "Materials Science, Chemistry & Physics Simulation (Must own MacBook)"
   },
   "list_AAABofcbjoSEjWGfDGRHbLrd": {
-   "active": false,
+   "active": true,
    "category": "Software Engineering",
-   "closed_at": "2026-12-16T14:13:06Z",
+   "closed_at": null,
    "commitment": "hourly",
    "first_seen": "2026-11-28T20:17:02Z",
    "id": "list_AAABofcbjoSEjWGfDGRHbLrd",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 2,
+   "misses": 0,
    "posted": "2026-11-20T03:59:00",
    "rate_freq": "hourly",
    "rate_max": 140.0,
    "rate_min": 40.0,
-   "reopen_count": 0,
+   "reopen_count": 1,
    "slot_hist": [
     [
      "2026-12-11T03:31:00Z",
@@ -11517,25 +11517,25 @@
      489
     ]
    ],
-   "slots": 489,
+   "slots": 110,
    "slots_before": 522,
    "title": "Chip Design (EDA, RTL, Analog & FPGA) (Must own MacBook)"
   },
   "list_AAABofcbjqcGs6bsQeZNdLm3": {
-   "active": false,
+   "active": true,
    "category": "Software Engineering",
-   "closed_at": "2026-12-16T14:13:06Z",
+   "closed_at": null,
    "commitment": "hourly",
    "first_seen": "2026-12-08T05:44:22Z",
    "id": "list_AAABofcbjqcGs6bsQeZNdLm3",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 2,
+   "misses": 0,
    "posted": "2026-11-20T03:59:00",
    "rate_freq": "hourly",
    "rate_max": 140.0,
    "rate_min": 40.0,
-   "reopen_count": 0,
+   "reopen_count": 1,
    "slot_hist": [
     [
      "2026-12-11T11:55:34Z",
@@ -11618,25 +11618,25 @@
      1713
     ]
    ],
-   "slots": 1713,
+   "slots": 2389,
    "slots_before": 1898,
    "title": "Medical and HealthCare (Must own MacBook)"
   },
   "list_AAABofcbjsKip_XMQKdBCreP": {
-   "active": false,
+   "active": true,
    "category": "Software Engineering",
-   "closed_at": "2026-12-16T14:13:06Z",
+   "closed_at": null,
    "commitment": "hourly",
    "first_seen": "2026-12-08T05:44:22Z",
    "id": "list_AAABofcbjsKip_XMQKdBCreP",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 2,
+   "misses": 0,
    "posted": "2026-11-20T03:59:00",
    "rate_freq": "hourly",
    "rate_max": 140.0,
    "rate_min": 40.0,
-   "reopen_count": 0,
+   "reopen_count": 1,
    "slot_hist": [
     [
      "2026-12-10T07:19:59Z",
@@ -11719,7 +11719,7 @@
      1707
     ]
    ],
-   "slots": 1707,
+   "slots": 764,
    "slots_before": 1740,
    "title": "Biology, Bioinformatics & Medical Imaging (Must own MacBook)"
   },
@@ -11825,20 +11825,20 @@
    "title": "Product Design & 3D Rendering (Must own MacBook)"
   },
   "list_AAABofcbjupzaGdCqQVJCZcf": {
-   "active": false,
+   "active": true,
    "category": "Software Engineering",
-   "closed_at": "2026-12-16T14:13:06Z",
+   "closed_at": null,
    "commitment": "hourly",
    "first_seen": "2026-12-08T05:44:22Z",
    "id": "list_AAABofcbjupzaGdCqQVJCZcf",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 2,
+   "misses": 0,
    "posted": "2026-11-20T03:59:00",
    "rate_freq": "hourly",
    "rate_max": 140.0,
    "rate_min": 40.0,
-   "reopen_count": 0,
+   "reopen_count": 1,
    "slot_hist": [
     [
      "2026-12-11T23:45:13Z",
@@ -11921,25 +11921,25 @@
      9688
     ]
    ],
-   "slots": 9688,
+   "slots": 3314,
    "slots_before": 9601,
    "title": "Alignment & Enterprise SaaS Operations (Must own MacBook)"
   },
   "list_AAABofcbjzd6DwS3GRRA0bcA": {
-   "active": false,
+   "active": true,
    "category": "Software Engineering",
-   "closed_at": "2026-12-16T14:13:06Z",
+   "closed_at": null,
    "commitment": "hourly",
    "first_seen": "2026-11-28T20:17:02Z",
    "id": "list_AAABofcbjzd6DwS3GRRA0bcA",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 2,
+   "misses": 0,
    "posted": "2026-11-20T03:59:00",
    "rate_freq": "hourly",
    "rate_max": 140.0,
    "rate_min": 40.0,
-   "reopen_count": 1,
+   "reopen_count": 2,
    "slot_hist": [
     [
      "2026-12-12T02:34:29Z",
@@ -12022,25 +12022,25 @@
      3215
     ]
    ],
-   "slots": 3215,
+   "slots": 526,
    "slots_before": 3511,
    "title": "Cybersecurity & Reverse Engineering (Must own MacBook)"
   },
   "list_AAABofcbkDgiIuoxe1ZAyZq4": {
-   "active": false,
+   "active": true,
    "category": "Software Engineering",
-   "closed_at": "2026-12-16T14:13:06Z",
+   "closed_at": null,
    "commitment": "hourly",
    "first_seen": "2026-11-28T20:17:02Z",
    "id": "list_AAABofcbkDgiIuoxe1ZAyZq4",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 2,
+   "misses": 0,
    "posted": "2026-11-20T03:59:01",
    "rate_freq": "hourly",
    "rate_max": 140.0,
    "rate_min": 40.0,
-   "reopen_count": 0,
+   "reopen_count": 1,
    "slot_hist": [
     [
      "2026-12-08T21:37:08Z",
@@ -12123,25 +12123,25 @@
      2930
     ]
    ],
-   "slots": 2930,
+   "slots": 92,
    "slots_before": 2945,
    "title": "Astrophysics, High-Energy Physics & Plasma / Fluids (Must own MacBook)"
   },
   "list_AAABofcbkKL5wpXzfAtOAKXF": {
-   "active": false,
+   "active": true,
    "category": "Software Engineering",
-   "closed_at": "2026-12-16T14:13:06Z",
+   "closed_at": null,
    "commitment": "hourly",
    "first_seen": "2026-12-08T05:44:22Z",
    "id": "list_AAABofcbkKL5wpXzfAtOAKXF",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 2,
+   "misses": 0,
    "posted": "2026-11-20T03:59:01",
    "rate_freq": "hourly",
    "rate_max": 140.0,
    "rate_min": 40.0,
-   "reopen_count": 0,
+   "reopen_count": 1,
    "slot_hist": [
     [
      "2026-12-10T19:13:13Z",
@@ -12224,25 +12224,25 @@
      1564
     ]
    ],
-   "slots": 1564,
+   "slots": 773,
    "slots_before": 1655,
    "title": "Legal & Compliance (Must own MacBook)"
   },
   "list_AAABofcib7nDRu3y2XdFEZNw": {
-   "active": false,
+   "active": true,
    "category": "Software Engineering",
-   "closed_at": "2026-12-16T14:13:06Z",
+   "closed_at": null,
    "commitment": "hourly",
    "first_seen": "2026-12-08T05:44:22Z",
    "id": "list_AAABofcib7nDRu3y2XdFEZNw",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 2,
+   "misses": 0,
    "posted": "2026-11-20T04:06:31",
    "rate_freq": "hourly",
    "rate_max": 140.0,
    "rate_min": 40.0,
-   "reopen_count": 0,
+   "reopen_count": 1,
    "slot_hist": [
     [
      "2026-12-11T19:03:59Z",
@@ -12325,25 +12325,25 @@
      9733
     ]
    ],
-   "slots": 9733,
+   "slots": 2384,
    "slots_before": 9498,
    "title": "Software Engineering (Brownfield Repos, CI/CD, Cloud & Infra) (Must own MacBook)"
   },
   "list_AAABofciengQ5SgzKihAqqm3": {
-   "active": false,
+   "active": true,
    "category": "Software Engineering",
-   "closed_at": "2026-12-16T14:13:06Z",
+   "closed_at": null,
    "commitment": "hourly",
    "first_seen": "2026-12-08T05:44:22Z",
    "id": "list_AAABofciengQ5SgzKihAqqm3",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 2,
+   "misses": 0,
    "posted": "2026-11-20T04:06:34",
    "rate_freq": "hourly",
    "rate_max": 140.0,
    "rate_min": 40.0,
-   "reopen_count": 0,
+   "reopen_count": 1,
    "slot_hist": [
     [
      "2026-12-11T00:12:45Z",
@@ -12426,25 +12426,25 @@
      781
     ]
    ],
-   "slots": 781,
+   "slots": 543,
    "slots_before": 915,
    "title": "Hardware Design (Mechanical CAD, CAE, BIM & PCB) (Must own MacBook)"
   },
   "list_AAABofcigrTn7JN3rd9MdKRV": {
-   "active": false,
+   "active": true,
    "category": "Software Engineering",
-   "closed_at": "2026-12-16T14:13:06Z",
+   "closed_at": null,
    "commitment": "hourly",
    "first_seen": "2026-12-04T17:23:28Z",
    "id": "list_AAABofcigrTn7JN3rd9MdKRV",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 2,
+   "misses": 0,
    "posted": "2026-11-20T04:06:36",
    "rate_freq": "hourly",
    "rate_max": 140.0,
    "rate_min": 40.0,
-   "reopen_count": 0,
+   "reopen_count": 1,
    "slot_hist": [
     [
      "2026-12-11T14:57:37Z",
@@ -12527,7 +12527,7 @@
      484
     ]
    ],
-   "slots": 484,
+   "slots": 184,
    "slots_before": 517,
    "title": "Architecture, Landscape & Interior / Trade Show Design (Must own MacBook)"
   },
@@ -13981,9 +13981,13 @@
     [
      "2026-12-22T11:23:38Z",
      19
+    ],
+    [
+     "2026-12-23T09:49:17Z",
+     18
     ]
    ],
-   "slots": 19,
+   "slots": 18,
    "title": "Security Researcher"
   },
   "list_AAABolIOBRxsjrbK1uFLzqXr": {
@@ -14288,10 +14292,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-12-18T15:17:43Z",
-     174
-    ],
-    [
      "2026-12-18T19:49:34Z",
      173
     ],
@@ -14366,9 +14366,13 @@
     [
      "2026-12-23T03:03:16Z",
      132
+    ],
+    [
+     "2026-12-23T09:49:17Z",
+     131
     ]
    ],
-   "slots": 132,
+   "slots": 131,
    "slots_before": 127,
    "title": "Nutrition & Dietary Habits Annotator"
   },
@@ -14434,9 +14438,13 @@
     [
      "2026-12-23T03:03:16Z",
      83
+    ],
+    [
+     "2026-12-23T09:49:17Z",
+     82
     ]
    ],
-   "slots": 83,
+   "slots": 82,
    "title": "Sleep Annotator"
   },
   "list_AAABomLwFrz2T7Zz35JM4oQz": {
