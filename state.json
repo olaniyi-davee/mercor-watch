@@ -5612,10 +5612,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-19T07:46:05Z",
-     3397
-    ],
-    [
      "2026-12-19T13:37:47Z",
      3354
     ],
@@ -5690,9 +5686,13 @@
     [
      "2026-12-23T09:49:17Z",
      3152
+    ],
+    [
+     "2026-12-23T16:53:48Z",
+     3137
     ]
    ],
-   "slots": 3152,
+   "slots": 3137,
    "slots_before": 3149,
    "title": "Retail Trader"
   },
@@ -10065,20 +10065,20 @@
    "title": "Enterprise Account Executive - AI Sales Expert"
   },
   "list_AAABodjkhcin__KeNFZHg54O": {
-   "active": false,
+   "active": true,
    "category": "Business Operations",
-   "closed_at": "2026-12-19T02:03:19Z",
+   "closed_at": null,
    "commitment": "part-time",
    "first_seen": "2026-11-14T07:49:59Z",
    "id": "list_AAABodjkhcin__KeNFZHg54O",
    "location": "Remote (US)",
    "low_alerted": false,
-   "misses": 2,
+   "misses": 0,
    "posted": "2026-11-14T07:10:18",
    "rate_freq": "hourly",
    "rate_max": 125.0,
    "rate_min": 100.0,
-   "reopen_count": 1,
+   "reopen_count": 2,
    "slot_hist": [
     [
      "2026-11-20T13:51:46Z",
@@ -10109,14 +10109,14 @@
    "title": "Enterprise Sales Manager – AI Training Specialist"
   },
   "list_AAABodwhFg-ByligFaNMTbdJ": {
-   "active": true,
+   "active": false,
    "category": null,
-   "closed_at": null,
+   "closed_at": "2026-12-23T16:53:48Z",
    "commitment": "full-time",
    "first_seen": "2026-11-14T22:39:23Z",
    "id": "list_AAABodwhFg-ByligFaNMTbdJ",
    "location": "United States",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-11-14T22:15:18",
    "rate_freq": "hourly",
    "rate_max": 100.0,
@@ -10126,14 +10126,14 @@
    "title": "Regulatory Affairs Expert"
   },
   "list_AAABodwhJxxnEH_MCFZCbpsk": {
-   "active": true,
+   "active": false,
    "category": null,
-   "closed_at": null,
+   "closed_at": "2026-12-23T16:53:48Z",
    "commitment": "full-time",
    "first_seen": "2026-11-14T22:39:23Z",
    "id": "list_AAABodwhJxxnEH_MCFZCbpsk",
    "location": "United States",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-11-14T22:15:22",
    "rate_freq": "hourly",
    "rate_max": 100.0,
@@ -10143,14 +10143,14 @@
    "title": "Clinical Development & Operations Expert"
   },
   "list_AAABodwhNcs38ACc-CRIT5kC": {
-   "active": true,
+   "active": false,
    "category": null,
-   "closed_at": null,
+   "closed_at": "2026-12-23T16:53:48Z",
    "commitment": "full-time",
    "first_seen": "2026-11-14T22:39:23Z",
    "id": "list_AAABodwhNcs38ACc-CRIT5kC",
    "location": "United States",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-11-14T22:15:26",
    "rate_freq": "hourly",
    "rate_max": 100.0,
@@ -10160,14 +10160,14 @@
    "title": "Pharmacovigilance & Medical Safety Expert"
   },
   "list_AAABodwhSO6KHR7Vl4tALZJa": {
-   "active": true,
+   "active": false,
    "category": null,
-   "closed_at": null,
+   "closed_at": "2026-12-23T16:53:48Z",
    "commitment": "full-time",
    "first_seen": "2026-11-14T22:39:23Z",
    "id": "list_AAABodwhSO6KHR7Vl4tALZJa",
    "location": "United States",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-11-14T22:15:31",
    "rate_freq": "hourly",
    "rate_max": 100.0,
@@ -10177,14 +10177,14 @@
    "title": "CMC, Manufacturing & Quality Expert"
   },
   "list_AAABodwhWFi4jOyOolVBaJGw": {
-   "active": true,
+   "active": false,
    "category": null,
-   "closed_at": null,
+   "closed_at": "2026-12-23T16:53:48Z",
    "commitment": "full-time",
    "first_seen": "2026-11-14T22:39:23Z",
    "id": "list_AAABodwhWFi4jOyOolVBaJGw",
    "location": "United States",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-11-14T22:15:35",
    "rate_freq": "hourly",
    "rate_max": 100.0,
@@ -10194,14 +10194,14 @@
    "title": "Medical Affairs & Commercial Expert"
   },
   "list_AAABodwhbMXQuKR3sa9LBqVq": {
-   "active": true,
+   "active": false,
    "category": null,
-   "closed_at": null,
+   "closed_at": "2026-12-23T16:53:48Z",
    "commitment": "full-time",
    "first_seen": "2026-11-14T22:39:23Z",
    "id": "list_AAABodwhbMXQuKR3sa9LBqVq",
    "location": "United States",
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-11-14T22:15:40",
    "rate_freq": "hourly",
    "rate_max": 100.0,
@@ -10629,10 +10629,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-10T16:20:54Z",
-     604
-    ],
-    [
      "2026-12-10T19:13:13Z",
      606
     ],
@@ -10707,9 +10703,13 @@
     [
      "2026-12-15T07:34:43Z",
      439
+    ],
+    [
+     "2026-12-23T16:53:48Z",
+     342
     ]
    ],
-   "slots": 341,
+   "slots": 342,
    "slots_before": 613,
    "title": "Quant Trading & Market Analytics (Must own MacBook)"
   },
@@ -10932,10 +10932,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-11T17:57:13Z",
-     4117
-    ],
-    [
      "2026-12-11T19:03:59Z",
      4129
     ],
@@ -11010,10 +11006,14 @@
     [
      "2026-12-15T07:34:43Z",
      4398
+    ],
+    [
+     "2026-12-23T16:53:48Z",
+     1531
     ]
    ],
-   "slots": 1528,
-   "slots_before": 4299,
+   "slots": 1531,
+   "slots_before": 1528,
    "title": "Finance (Deal Rooms, Accounting, ERP & BI) (Must own MacBook)"
   },
   "list_AAABofcbjkdYncRWCDxIdJNr": {
@@ -11235,10 +11235,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-10T20:39:16Z",
-     2377
-    ],
-    [
      "2026-12-10T21:56:44Z",
      2379
     ],
@@ -11313,10 +11309,14 @@
     [
      "2026-12-15T07:34:43Z",
      2069
+    ],
+    [
+     "2026-12-23T16:53:48Z",
+     680
     ]
    ],
-   "slots": 676,
-   "slots_before": 2401,
+   "slots": 680,
+   "slots_before": 676,
    "title": "Recursive Self-Improvement (RSI — ML / RL Research Eng) (Must own MacBook)"
   },
   "list_AAABofcbjnbKOW0Z6fBLnYxd": {
@@ -11335,10 +11335,6 @@
    "rate_min": 40.0,
    "reopen_count": 2,
    "slot_hist": [
-    [
-     "2026-12-10T16:20:54Z",
-     1634
-    ],
     [
      "2026-12-10T17:59:03Z",
      1635
@@ -11414,9 +11410,13 @@
     [
      "2026-12-15T07:34:43Z",
      1557
+    ],
+    [
+     "2026-12-23T16:53:48Z",
+     784
     ]
    ],
-   "slots": 783,
+   "slots": 784,
    "slots_before": 1646,
    "title": "Materials Science, Chemistry & Physics Simulation (Must own MacBook)"
   },
@@ -11538,10 +11538,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-11T11:55:34Z",
-     1782
-    ],
-    [
      "2026-12-11T17:57:13Z",
      1785
     ],
@@ -11616,9 +11612,13 @@
     [
      "2026-12-15T07:34:43Z",
      1713
+    ],
+    [
+     "2026-12-23T16:53:48Z",
+     2391
     ]
    ],
-   "slots": 2389,
+   "slots": 2391,
    "slots_before": 1898,
    "title": "Medical and HealthCare (Must own MacBook)"
   },
@@ -11841,10 +11841,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-11T23:45:13Z",
-     9138
-    ],
-    [
      "2026-12-12T00:43:23Z",
      9139
     ],
@@ -11919,9 +11915,13 @@
     [
      "2026-12-15T07:34:43Z",
      9688
+    ],
+    [
+     "2026-12-23T16:53:48Z",
+     3315
     ]
    ],
-   "slots": 3314,
+   "slots": 3315,
    "slots_before": 9601,
    "title": "Alignment & Enterprise SaaS Operations (Must own MacBook)"
   },
@@ -11941,10 +11941,6 @@
    "rate_min": 40.0,
    "reopen_count": 2,
    "slot_hist": [
-    [
-     "2026-12-12T02:34:29Z",
-     3517
-    ],
     [
      "2026-12-12T04:04:32Z",
      3515
@@ -12020,9 +12016,13 @@
     [
      "2026-12-15T07:34:43Z",
      3215
+    ],
+    [
+     "2026-12-23T16:53:48Z",
+     527
     ]
    ],
-   "slots": 526,
+   "slots": 527,
    "slots_before": 3511,
    "title": "Cybersecurity & Reverse Engineering (Must own MacBook)"
   },
@@ -12144,10 +12144,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-10T19:13:13Z",
-     1667
-    ],
-    [
      "2026-12-11T00:12:45Z",
      1668
     ],
@@ -12222,9 +12218,13 @@
     [
      "2026-12-15T07:34:43Z",
      1564
+    ],
+    [
+     "2026-12-23T16:53:48Z",
+     774
     ]
    ],
-   "slots": 773,
+   "slots": 774,
    "slots_before": 1655,
    "title": "Legal & Compliance (Must own MacBook)"
   },
@@ -12244,10 +12244,6 @@
    "rate_min": 40.0,
    "reopen_count": 1,
    "slot_hist": [
-    [
-     "2026-12-11T19:03:59Z",
-     8736
-    ],
     [
      "2026-12-11T20:30:42Z",
      8749
@@ -12323,10 +12319,14 @@
     [
      "2026-12-15T07:34:43Z",
      9733
+    ],
+    [
+     "2026-12-23T16:53:48Z",
+     2389
     ]
    ],
-   "slots": 2384,
-   "slots_before": 9498,
+   "slots": 2389,
+   "slots_before": 2384,
    "title": "Software Engineering (Brownfield Repos, CI/CD, Cloud & Infra) (Must own MacBook)"
   },
   "list_AAABofciengQ5SgzKihAqqm3": {
@@ -12345,10 +12345,6 @@
    "rate_min": 40.0,
    "reopen_count": 1,
    "slot_hist": [
-    [
-     "2026-12-11T00:12:45Z",
-     905
-    ],
     [
      "2026-12-11T03:31:00Z",
      907
@@ -12424,9 +12420,13 @@
     [
      "2026-12-15T07:34:43Z",
      781
+    ],
+    [
+     "2026-12-23T16:53:48Z",
+     544
     ]
    ],
-   "slots": 543,
+   "slots": 544,
    "slots_before": 915,
    "title": "Hardware Design (Mechanical CAD, CAE, BIM & PCB) (Must own MacBook)"
   },
@@ -13985,9 +13985,13 @@
     [
      "2026-12-23T09:49:17Z",
      18
+    ],
+    [
+     "2026-12-23T16:53:48Z",
+     17
     ]
    ],
-   "slots": 18,
+   "slots": 17,
    "title": "Security Researcher"
   },
   "list_AAABolIOBRxsjrbK1uFLzqXr": {
@@ -14161,10 +14165,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-12-18T23:09:36Z",
-     124
-    ],
-    [
      "2026-12-19T02:03:19Z",
      116
     ],
@@ -14239,9 +14239,13 @@
     [
      "2026-12-23T03:03:16Z",
      44
+    ],
+    [
+     "2026-12-23T16:53:48Z",
+     42
     ]
    ],
-   "slots": 44,
+   "slots": 42,
    "title": "Health Coach Annotator"
   },
   "list_AAABomJQ9ep0RTbr6S1DbKbJ": {
@@ -14291,10 +14295,6 @@
    "rate_min": 70.0,
    "reopen_count": 0,
    "slot_hist": [
-    [
-     "2026-12-18T19:49:34Z",
-     173
-    ],
     [
      "2026-12-18T23:09:36Z",
      161
@@ -14370,9 +14370,13 @@
     [
      "2026-12-23T09:49:17Z",
      131
+    ],
+    [
+     "2026-12-23T16:53:48Z",
+     127
     ]
    ],
-   "slots": 131,
+   "slots": 127,
    "slots_before": 127,
    "title": "Nutrition & Dietary Habits Annotator"
   },
@@ -14442,9 +14446,13 @@
     [
      "2026-12-23T09:49:17Z",
      82
+    ],
+    [
+     "2026-12-23T16:53:48Z",
+     81
     ]
    ],
-   "slots": 82,
+   "slots": 81,
    "title": "Sleep Annotator"
   },
   "list_AAABomLwFrz2T7Zz35JM4oQz": {
@@ -14710,7 +14718,7 @@
    "first_seen": "2026-12-19T13:37:47Z",
    "id": "list_AAABoo53suph4EJ_3Q9Lb53U",
    "location": "Remote",
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-12-19T13:22:19",
    "rate_freq": "hourly",
    "rate_max": 180.0,
@@ -14844,6 +14852,23 @@
    "reopen_count": 0,
    "slots": 1,
    "title": "Environment Engineer: AI Agent Evaluation"
+  },
+  "list_AAABoqLxX8GZrDM_g49LGYLN": {
+   "active": true,
+   "category": null,
+   "closed_at": null,
+   "commitment": "full-time",
+   "first_seen": "2026-12-23T16:53:48Z",
+   "id": "list_AAABoqLxX8GZrDM_g49LGYLN",
+   "location": "Remote (US East Coast / London, UK)",
+   "misses": 0,
+   "posted": "2026-12-23T12:47:37",
+   "rate_freq": "hourly",
+   "rate_max": 95.0,
+   "rate_min": 80.0,
+   "reopen_count": 0,
+   "slots": 10,
+   "title": "Economics Research Consultant, Empirical Economics"
   }
  }
 }
