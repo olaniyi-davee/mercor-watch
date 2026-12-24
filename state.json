@@ -5612,10 +5612,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-19T17:52:26Z",
-     3316
-    ],
-    [
      "2026-12-19T20:43:58Z",
      3293
     ],
@@ -5690,9 +5686,13 @@
     [
      "2026-12-23T21:43:45Z",
      2870
+    ],
+    [
+     "2026-12-24T01:57:37Z",
+     2669
     ]
    ],
-   "slots": 2870,
+   "slots": 2669,
    "slots_before": 3149,
    "title": "Retail Trader"
   },
@@ -10730,10 +10730,6 @@
    "reopen_count": 2,
    "slot_hist": [
     [
-     "2026-12-10T16:20:54Z",
-     321
-    ],
-    [
      "2026-12-10T19:13:13Z",
      323
     ],
@@ -10808,9 +10804,13 @@
     [
      "2026-12-15T07:34:43Z",
      286
+    ],
+    [
+     "2026-12-24T01:57:37Z",
+     626
     ]
    ],
-   "slots": 625,
+   "slots": 626,
    "slots_before": 327,
    "title": "Audio & Music Production (Must own MacBook)"
   },
@@ -10830,10 +10830,6 @@
    "rate_min": 40.0,
    "reopen_count": 1,
    "slot_hist": [
-    [
-     "2026-12-11T14:57:37Z",
-     58
-    ],
     [
      "2026-12-11T16:26:16Z",
      56
@@ -10909,9 +10905,13 @@
     [
      "2026-12-14T10:06:45Z",
      39
+    ],
+    [
+     "2026-12-24T01:57:37Z",
+     130
     ]
    ],
-   "slots": 131,
+   "slots": 130,
    "slots_before": 41,
    "title": "Game Dev, NFT/AR/VR & Game Art (Must own MacBook)"
   },
@@ -11336,10 +11336,6 @@
    "reopen_count": 2,
    "slot_hist": [
     [
-     "2026-12-10T17:59:03Z",
-     1635
-    ],
-    [
      "2026-12-10T19:13:13Z",
      1637
     ],
@@ -11414,9 +11410,13 @@
     [
      "2026-12-23T16:53:48Z",
      784
+    ],
+    [
+     "2026-12-24T01:57:37Z",
+     783
     ]
    ],
-   "slots": 784,
+   "slots": 783,
    "slots_before": 1646,
    "title": "Materials Science, Chemistry & Physics Simulation (Must own MacBook)"
   },
@@ -14169,10 +14169,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-12-19T07:46:05Z",
-     115
-    ],
-    [
      "2026-12-19T13:37:47Z",
      114
     ],
@@ -14247,9 +14243,13 @@
     [
      "2026-12-23T21:43:45Z",
      34
+    ],
+    [
+     "2026-12-24T01:57:37Z",
+     29
     ]
    ],
-   "slots": 34,
+   "slots": 29,
    "title": "Health Coach Annotator"
   },
   "list_AAABomJQ9ep0RTbr6S1DbKbJ": {
@@ -14299,10 +14299,6 @@
    "rate_min": 70.0,
    "reopen_count": 0,
    "slot_hist": [
-    [
-     "2026-12-19T02:03:19Z",
-     157
-    ],
     [
      "2026-12-19T07:46:05Z",
      156
@@ -14378,9 +14374,13 @@
     [
      "2026-12-23T21:43:45Z",
      122
+    ],
+    [
+     "2026-12-24T01:57:37Z",
+     115
     ]
    ],
-   "slots": 122,
+   "slots": 115,
    "slots_before": 127,
    "title": "Nutrition & Dietary Habits Annotator"
   },
