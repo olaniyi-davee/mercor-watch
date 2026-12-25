@@ -10730,10 +10730,6 @@
    "reopen_count": 2,
    "slot_hist": [
     [
-     "2026-12-11T00:12:45Z",
-     323
-    ],
-    [
      "2026-12-11T03:31:00Z",
      324
     ],
@@ -10808,9 +10804,13 @@
     [
      "2026-12-24T20:53:15Z",
      626
+    ],
+    [
+     "2026-12-25T07:27:09Z",
+     627
     ]
    ],
-   "slots": 626,
+   "slots": 627,
    "slots_before": 327,
    "title": "Audio & Music Production (Must own MacBook)"
   },
@@ -10932,10 +10932,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-11T22:45:24Z",
-     4164
-    ],
-    [
      "2026-12-11T23:45:13Z",
      4170
     ],
@@ -11010,9 +11006,13 @@
     [
      "2026-12-24T20:53:15Z",
      1539
+    ],
+    [
+     "2026-12-25T07:27:09Z",
+     1540
     ]
    ],
-   "slots": 1539,
+   "slots": 1540,
    "slots_before": 1534,
    "title": "Finance (Deal Rooms, Accounting, ERP & BI) (Must own MacBook)"
   },
@@ -11235,10 +11235,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-11T08:48:36Z",
-     2390
-    ],
-    [
      "2026-12-11T19:03:59Z",
      2398
     ],
@@ -11313,10 +11309,14 @@
     [
      "2026-12-25T00:58:37Z",
      689
+    ],
+    [
+     "2026-12-25T07:27:09Z",
+     692
     ]
    ],
-   "slots": 689,
-   "slots_before": 683,
+   "slots": 692,
+   "slots_before": 689,
    "title": "Recursive Self-Improvement (RSI — ML / RL Research Eng) (Must own MacBook)"
   },
   "list_AAABofcbjnbKOW0Z6fBLnYxd": {
@@ -11437,10 +11437,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-11T05:15:28Z",
-     532
-    ],
-    [
      "2026-12-11T08:48:36Z",
      531
     ],
@@ -11515,9 +11511,13 @@
     [
      "2026-12-24T08:18:12Z",
      111
+    ],
+    [
+     "2026-12-25T07:27:09Z",
+     110
     ]
    ],
-   "slots": 111,
+   "slots": 110,
    "slots_before": 522,
    "title": "Chip Design (EDA, RTL, Analog & FPGA) (Must own MacBook)"
   },
@@ -13997,9 +13997,13 @@
     [
      "2026-12-23T21:43:45Z",
      16
+    ],
+    [
+     "2026-12-25T07:27:09Z",
+     15
     ]
    ],
-   "slots": 16,
+   "slots": 15,
    "title": "Security Researcher"
   },
   "list_AAABolIOBRxsjrbK1uFLzqXr": {
@@ -14173,10 +14177,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-12-20T02:19:11Z",
-     94
-    ],
-    [
      "2026-12-20T08:24:13Z",
      92
     ],
@@ -14251,9 +14251,13 @@
     [
      "2026-12-25T00:58:37Z",
      13
+    ],
+    [
+     "2026-12-25T07:27:09Z",
+     11
     ]
    ],
-   "slots": 13,
+   "slots": 11,
    "title": "Health Coach Annotator"
   },
   "list_AAABomJQ9ep0RTbr6S1DbKbJ": {
@@ -14303,10 +14307,6 @@
    "rate_min": 70.0,
    "reopen_count": 0,
    "slot_hist": [
-    [
-     "2026-12-19T23:35:33Z",
-     145
-    ],
     [
      "2026-12-20T02:19:11Z",
      142
@@ -14382,9 +14382,13 @@
     [
      "2026-12-25T00:58:37Z",
      86
+    ],
+    [
+     "2026-12-25T07:27:09Z",
+     84
     ]
    ],
-   "slots": 86,
+   "slots": 84,
    "slots_before": 127,
    "title": "Nutrition & Dietary Habits Annotator"
   },
@@ -14466,9 +14470,13 @@
     [
      "2026-12-25T00:58:37Z",
      79
+    ],
+    [
+     "2026-12-25T07:27:09Z",
+     78
     ]
    ],
-   "slots": 79,
+   "slots": 78,
    "title": "Sleep Annotator"
   },
   "list_AAABomLwFrz2T7Zz35JM4oQz": {
@@ -14900,7 +14908,13 @@
    "rate_max": 130.0,
    "rate_min": 130.0,
    "reopen_count": 0,
-   "slots": 181,
+   "slot_hist": [
+    [
+     "2026-12-25T07:27:09Z",
+     179
+    ]
+   ],
+   "slots": 179,
    "title": "Legal Expert - Antitrust and Competition"
   }
  }
