@@ -5612,10 +5612,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-20T22:01:13Z",
-     3253
-    ],
-    [
      "2026-12-21T01:10:05Z",
      3243
     ],
@@ -5690,9 +5686,13 @@
     [
      "2026-12-25T20:27:03Z",
      2609
+    ],
+    [
+     "2026-12-26T00:23:14Z",
+     2611
     ]
    ],
-   "slots": 2609,
+   "slots": 2611,
    "slots_before": 2594,
    "title": "Retail Trader"
   },
@@ -10831,10 +10831,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-11T17:57:13Z",
-     50
-    ],
-    [
      "2026-12-11T19:03:59Z",
      47
     ],
@@ -10909,9 +10905,13 @@
     [
      "2026-12-25T20:27:03Z",
      131
+    ],
+    [
+     "2026-12-26T00:23:14Z",
+     130
     ]
    ],
-   "slots": 131,
+   "slots": 130,
    "slots_before": 41,
    "title": "Game Dev, NFT/AR/VR & Game Art (Must own MacBook)"
   },
@@ -10931,10 +10931,6 @@
    "rate_min": 40.0,
    "reopen_count": 1,
    "slot_hist": [
-    [
-     "2026-12-12T02:34:29Z",
-     4178
-    ],
     [
      "2026-12-12T05:29:49Z",
      4179
@@ -11010,9 +11006,13 @@
     [
      "2026-12-25T14:59:34Z",
      1545
+    ],
+    [
+     "2026-12-26T00:23:14Z",
+     1546
     ]
    ],
-   "slots": 1545,
+   "slots": 1546,
    "slots_before": 1540,
    "title": "Finance (Deal Rooms, Accounting, ERP & BI) (Must own MacBook)"
   },
@@ -11235,10 +11235,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-11T21:41:32Z",
-     2402
-    ],
-    [
      "2026-12-11T23:45:13Z",
      2398
     ],
@@ -11313,9 +11309,13 @@
     [
      "2026-12-25T20:27:03Z",
      705
+    ],
+    [
+     "2026-12-26T00:23:14Z",
+     706
     ]
    ],
-   "slots": 705,
+   "slots": 706,
    "slots_before": 699,
    "title": "Recursive Self-Improvement (RSI — ML / RL Research Eng) (Must own MacBook)"
   },
@@ -11538,10 +11538,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-12T00:43:23Z",
-     1793
-    ],
-    [
      "2026-12-12T02:34:29Z",
      1795
     ],
@@ -11616,9 +11612,13 @@
     [
      "2026-12-25T20:27:03Z",
      2408
+    ],
+    [
+     "2026-12-26T00:23:14Z",
+     2409
     ]
    ],
-   "slots": 2408,
+   "slots": 2409,
    "slots_before": 2404,
    "title": "Medical and HealthCare (Must own MacBook)"
   },
@@ -11638,10 +11638,6 @@
    "rate_min": 40.0,
    "reopen_count": 1,
    "slot_hist": [
-    [
-     "2026-12-10T07:19:59Z",
-     1725
-    ],
     [
      "2026-12-10T11:09:15Z",
      1726
@@ -11717,9 +11713,13 @@
     [
      "2026-12-15T07:34:43Z",
      1707
+    ],
+    [
+     "2026-12-26T00:23:14Z",
+     765
     ]
    ],
-   "slots": 764,
+   "slots": 765,
    "slots_before": 1740,
    "title": "Biology, Bioinformatics & Medical Imaging (Must own MacBook)"
   },
@@ -14001,9 +14001,13 @@
     [
      "2026-12-25T07:27:09Z",
      15
+    ],
+    [
+     "2026-12-26T00:23:14Z",
+     14
     ]
    ],
-   "slots": 15,
+   "slots": 14,
    "title": "Security Researcher"
   },
   "list_AAABolIOBRxsjrbK1uFLzqXr": {
@@ -14177,10 +14181,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-12-20T18:53:22Z",
-     83
-    ],
-    [
      "2026-12-20T22:01:13Z",
      81
     ],
@@ -14255,9 +14255,13 @@
     [
      "2026-12-25T20:27:03Z",
      7
+    ],
+    [
+     "2026-12-26T00:23:14Z",
+     6
     ]
    ],
-   "slots": 7,
+   "slots": 6,
    "title": "Health Coach Annotator"
   },
   "list_AAABomJQ9ep0RTbr6S1DbKbJ": {
@@ -14307,10 +14311,6 @@
    "rate_min": 70.0,
    "reopen_count": 0,
    "slot_hist": [
-    [
-     "2026-12-20T18:53:22Z",
-     134
-    ],
     [
      "2026-12-20T22:01:13Z",
      131
@@ -14386,9 +14386,13 @@
     [
      "2026-12-25T20:27:03Z",
      81
+    ],
+    [
+     "2026-12-26T00:23:14Z",
+     80
     ]
    ],
-   "slots": 81,
+   "slots": 80,
    "slots_before": 127,
    "title": "Nutrition & Dietary Habits Annotator"
   },
@@ -14482,9 +14486,13 @@
     [
      "2026-12-25T20:27:03Z",
      75
+    ],
+    [
+     "2026-12-26T00:23:14Z",
+     74
     ]
    ],
-   "slots": 75,
+   "slots": 74,
    "title": "Sleep Annotator"
   },
   "list_AAABomLwFrz2T7Zz35JM4oQz": {
