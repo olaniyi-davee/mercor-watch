@@ -5612,10 +5612,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-21T01:10:05Z",
-     3243
-    ],
-    [
      "2026-12-21T07:13:20Z",
      3240
     ],
@@ -5690,10 +5686,14 @@
     [
      "2026-12-26T00:23:14Z",
      2611
+    ],
+    [
+     "2026-12-26T06:22:19Z",
+     2618
     ]
    ],
-   "slots": 2611,
-   "slots_before": 2594,
+   "slots": 2618,
+   "slots_before": 2611,
    "title": "Retail Trader"
   },
   "list_AAABoWtv330pzH8496dGyKTt": {
@@ -9730,10 +9730,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-11-19T04:32:23Z",
-     37
-    ],
-    [
      "2026-11-19T06:32:59Z",
      36
     ],
@@ -9808,9 +9804,13 @@
     [
      "2026-12-18T23:09:36Z",
      33
+    ],
+    [
+     "2026-12-26T06:22:19Z",
+     34
     ]
    ],
-   "slots": 33,
+   "slots": 34,
    "slots_before": 26,
    "title": "Accounting Expert"
   },
@@ -10932,10 +10932,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-12T05:29:49Z",
-     4179
-    ],
-    [
      "2026-12-12T08:37:21Z",
      4181
     ],
@@ -11010,9 +11006,13 @@
     [
      "2026-12-26T00:23:14Z",
      1546
+    ],
+    [
+     "2026-12-26T06:22:19Z",
+     1547
     ]
    ],
-   "slots": 1546,
+   "slots": 1547,
    "slots_before": 1540,
    "title": "Finance (Deal Rooms, Accounting, ERP & BI) (Must own MacBook)"
   },
@@ -11134,10 +11134,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-11T23:45:13Z",
-     3200
-    ],
-    [
      "2026-12-12T00:43:23Z",
      3201
     ],
@@ -11212,9 +11208,13 @@
     [
      "2026-12-25T00:58:37Z",
      1003
+    ],
+    [
+     "2026-12-26T06:22:19Z",
+     1004
     ]
    ],
-   "slots": 1003,
+   "slots": 1004,
    "slots_before": 1000,
    "title": "Creative, UI/UX & 3D Flagships (Must own MacBook)"
   },
@@ -11538,10 +11538,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-12T02:34:29Z",
-     1795
-    ],
-    [
      "2026-12-12T05:29:49Z",
      1797
     ],
@@ -11616,9 +11612,13 @@
     [
      "2026-12-26T00:23:14Z",
      2409
+    ],
+    [
+     "2026-12-26T06:22:19Z",
+     2410
     ]
    ],
-   "slots": 2409,
+   "slots": 2410,
    "slots_before": 2404,
    "title": "Medical and HealthCare (Must own MacBook)"
   },
@@ -11942,10 +11942,6 @@
    "reopen_count": 2,
    "slot_hist": [
     [
-     "2026-12-12T14:24:20Z",
-     3534
-    ],
-    [
      "2026-12-12T15:32:18Z",
      3533
     ],
@@ -12020,9 +12016,13 @@
     [
      "2026-12-25T20:27:03Z",
      543
+    ],
+    [
+     "2026-12-26T06:22:19Z",
+     544
     ]
    ],
-   "slots": 543,
+   "slots": 544,
    "slots_before": 537,
    "title": "Cybersecurity & Reverse Engineering (Must own MacBook)"
   },
@@ -12245,10 +12245,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-12T08:37:21Z",
-     8793
-    ],
-    [
      "2026-12-12T10:57:08Z",
      9623
     ],
@@ -12323,9 +12319,13 @@
     [
      "2026-12-25T20:27:03Z",
      2411
+    ],
+    [
+     "2026-12-26T06:22:19Z",
+     2412
     ]
    ],
-   "slots": 2411,
+   "slots": 2412,
    "slots_before": 2402,
    "title": "Software Engineering (Brownfield Repos, CI/CD, Cloud & Infra) (Must own MacBook)"
   },
@@ -14173,6 +14173,7 @@
    "first_seen": "2026-12-17T02:29:30Z",
    "id": "list_AAABomJQ4L0QF0ON48dNloRj",
    "location": "Remote",
+   "low_alerted": true,
    "misses": 0,
    "posted": "2026-12-10T23:36:37",
    "rate_freq": "hourly",
@@ -14180,10 +14181,6 @@
    "rate_min": 70.0,
    "reopen_count": 0,
    "slot_hist": [
-    [
-     "2026-12-20T22:01:13Z",
-     81
-    ],
     [
      "2026-12-21T01:10:05Z",
      77
@@ -14259,9 +14256,13 @@
     [
      "2026-12-26T00:23:14Z",
      6
+    ],
+    [
+     "2026-12-26T06:22:19Z",
+     5
     ]
    ],
-   "slots": 6,
+   "slots": 5,
    "title": "Health Coach Annotator"
   },
   "list_AAABomJQ9ep0RTbr6S1DbKbJ": {
@@ -14311,10 +14312,6 @@
    "rate_min": 70.0,
    "reopen_count": 0,
    "slot_hist": [
-    [
-     "2026-12-20T22:01:13Z",
-     131
-    ],
     [
      "2026-12-21T01:10:05Z",
      128
@@ -14390,9 +14387,13 @@
     [
      "2026-12-26T00:23:14Z",
      80
+    ],
+    [
+     "2026-12-26T06:22:19Z",
+     79
     ]
    ],
-   "slots": 80,
+   "slots": 79,
    "slots_before": 127,
    "title": "Nutrition & Dietary Habits Annotator"
   },
@@ -14936,9 +14937,13 @@
     [
      "2026-12-25T20:27:03Z",
      170
+    ],
+    [
+     "2026-12-26T06:22:19Z",
+     169
     ]
    ],
-   "slots": 170,
+   "slots": 169,
    "title": "Legal Expert - Antitrust and Competition"
   }
  }
