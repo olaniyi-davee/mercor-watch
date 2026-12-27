@@ -5612,10 +5612,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-22T11:23:38Z",
-     3182
-    ],
-    [
      "2026-12-22T18:05:08Z",
      3155
     ],
@@ -5690,9 +5686,13 @@
     [
      "2026-12-27T07:29:38Z",
      2625
+    ],
+    [
+     "2026-12-27T14:44:19Z",
+     2626
     ]
    ],
-   "slots": 2625,
+   "slots": 2626,
    "slots_before": 2618,
    "title": "Retail Trader"
   },
@@ -10629,10 +10629,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-11T19:03:59Z",
-     617
-    ],
-    [
      "2026-12-11T20:30:42Z",
      618
     ],
@@ -10707,9 +10703,13 @@
     [
      "2026-12-26T22:03:01Z",
      352
+    ],
+    [
+     "2026-12-27T14:44:19Z",
+     353
     ]
    ],
-   "slots": 352,
+   "slots": 353,
    "slots_before": 613,
    "title": "Quant Trading & Market Analytics (Must own MacBook)"
   },
@@ -10932,10 +10932,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-12T10:57:08Z",
-     4330
-    ],
-    [
      "2026-12-12T14:24:20Z",
      4332
     ],
@@ -11010,9 +11006,13 @@
     [
      "2026-12-26T13:32:42Z",
      1548
+    ],
+    [
+     "2026-12-27T14:44:19Z",
+     1549
     ]
    ],
-   "slots": 1548,
+   "slots": 1549,
    "slots_before": 1540,
    "title": "Finance (Deal Rooms, Accounting, ERP & BI) (Must own MacBook)"
   },
@@ -12144,10 +12144,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-11T19:03:59Z",
-     1673
-    ],
-    [
      "2026-12-11T20:30:42Z",
      1674
     ],
@@ -12222,9 +12218,13 @@
     [
      "2026-12-25T20:27:03Z",
      783
+    ],
+    [
+     "2026-12-27T14:44:19Z",
+     784
     ]
    ],
-   "slots": 783,
+   "slots": 784,
    "slots_before": 774,
    "title": "Legal & Compliance (Must own MacBook)"
   },
@@ -13091,9 +13091,13 @@
     [
      "2026-12-27T07:29:38Z",
      182
+    ],
+    [
+     "2026-12-27T14:44:19Z",
+     181
     ]
    ],
-   "slots": 182,
+   "slots": 181,
    "title": "Data Science Experts"
   },
   "list_AAABohqflCeyCfOx2dlG4JP0": {
@@ -15001,9 +15005,13 @@
     [
      "2026-12-26T18:19:19Z",
      162
+    ],
+    [
+     "2026-12-27T14:44:19Z",
+     159
     ]
    ],
-   "slots": 162,
+   "slots": 159,
    "title": "Legal Expert - Antitrust and Competition"
   }
  }
