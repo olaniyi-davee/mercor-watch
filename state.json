@@ -5612,10 +5612,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-21T23:22:30Z",
-     3197
-    ],
-    [
      "2026-12-22T04:00:21Z",
      3196
     ],
@@ -5690,9 +5686,13 @@
     [
      "2026-12-26T22:03:01Z",
      2623
+    ],
+    [
+     "2026-12-27T01:23:45Z",
+     2624
     ]
    ],
-   "slots": 2623,
+   "slots": 2624,
    "slots_before": 2618,
    "title": "Retail Trader"
   },
@@ -11639,10 +11639,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-10T16:20:54Z",
-     1733
-    ],
-    [
      "2026-12-10T19:13:13Z",
      1738
     ],
@@ -11717,9 +11713,13 @@
     [
      "2026-12-26T18:19:19Z",
      766
+    ],
+    [
+     "2026-12-27T01:23:45Z",
+     767
     ]
    ],
-   "slots": 766,
+   "slots": 767,
    "slots_before": 1740,
    "title": "Biology, Bioinformatics & Medical Imaging (Must own MacBook)"
   },
@@ -12447,10 +12447,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-11T21:41:32Z",
-     522
-    ],
-    [
      "2026-12-12T04:04:32Z",
      521
     ],
@@ -12525,9 +12521,13 @@
     [
      "2026-12-26T13:32:42Z",
      187
+    ],
+    [
+     "2026-12-27T01:23:45Z",
+     188
     ]
    ],
-   "slots": 187,
+   "slots": 188,
    "slots_before": 517,
    "title": "Architecture, Landscape & Interior / Trade Show Design (Must own MacBook)"
   },
@@ -12547,10 +12547,6 @@
    "rate_min": 130.0,
    "reopen_count": 1,
    "slot_hist": [
-    [
-     "2026-12-06T01:52:50Z",
-     185
-    ],
     [
      "2026-12-06T02:43:54Z",
      183
@@ -12626,9 +12622,13 @@
     [
      "2026-12-22T22:57:08Z",
      99
+    ],
+    [
+     "2026-12-27T01:23:45Z",
+     97
     ]
    ],
-   "slots": 99,
+   "slots": 97,
    "title": "Higher Education Experts"
   },
   "list_AAABog7vaaMr5nj4ulxCxpG4": {
@@ -12932,7 +12932,13 @@
    "rate_max": 95.0,
    "rate_min": 95.0,
    "reopen_count": 1,
-   "slots": 220,
+   "slot_hist": [
+    [
+     "2026-12-27T01:23:45Z",
+     217
+    ]
+   ],
+   "slots": 217,
    "title": "Insurance Experts"
   },
   "list_AAABohqRvG_8qkyx0blHU7zI": {
@@ -12950,7 +12956,13 @@
    "rate_max": 150.0,
    "rate_min": 150.0,
    "reopen_count": 1,
-   "slots": 220,
+   "slot_hist": [
+    [
+     "2026-12-27T01:23:45Z",
+     218
+    ]
+   ],
+   "slots": 218,
    "title": "Investment Banking Experts"
   },
   "list_AAABohqXyXHCp5ToCf9Mu5Iv": {
@@ -12975,9 +12987,13 @@
     [
      "2026-12-22T22:57:08Z",
      210
+    ],
+    [
+     "2026-12-27T01:23:45Z",
+     209
     ]
    ],
-   "slots": 210,
+   "slots": 209,
    "title": "Public Health Experts"
   },
   "list_AAABohqcDWwaXV8VM_tDTpZR": {
@@ -13059,9 +13075,13 @@
     [
      "2026-12-24T08:18:12Z",
      189
+    ],
+    [
+     "2026-12-27T01:23:45Z",
+     187
     ]
    ],
-   "slots": 189,
+   "slots": 187,
    "title": "Data Science Experts"
   },
   "list_AAABohqflCeyCfOx2dlG4JP0": {
@@ -13126,7 +13146,13 @@
    "rate_max": 100.0,
    "rate_min": 100.0,
    "reopen_count": 0,
-   "slots": 220,
+   "slot_hist": [
+    [
+     "2026-12-27T01:23:45Z",
+     219
+    ]
+   ],
+   "slots": 219,
    "title": "HR & Staffing Experts"
   },
   "list_AAABoi-m3Y5GOIkDvptDlaSc": {
@@ -14162,7 +14188,13 @@
    "rate_max": 130.0,
    "rate_min": 130.0,
    "reopen_count": 0,
-   "slots": 220,
+   "slot_hist": [
+    [
+     "2026-12-27T01:23:45Z",
+     216
+    ]
+   ],
+   "slots": 216,
    "title": "Litigation Experts"
   },
   "list_AAABomJQ4L0QF0ON48dNloRj": {
@@ -14174,7 +14206,7 @@
    "id": "list_AAABomJQ4L0QF0ON48dNloRj",
    "location": "Remote",
    "low_alerted": true,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-12-10T23:36:37",
    "rate_freq": "hourly",
    "rate_max": 70.0,
@@ -14313,10 +14345,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-12-21T16:53:57Z",
-     154
-    ],
-    [
      "2026-12-21T23:22:30Z",
      142
     ],
@@ -14391,9 +14419,13 @@
     [
      "2026-12-26T22:03:01Z",
      74
+    ],
+    [
+     "2026-12-27T01:23:45Z",
+     72
     ]
    ],
-   "slots": 74,
+   "slots": 72,
    "slots_before": 127,
    "title": "Nutrition & Dietary Habits Annotator"
   },
