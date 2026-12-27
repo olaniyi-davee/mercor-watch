@@ -5612,10 +5612,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-22T04:00:21Z",
-     3196
-    ],
-    [
      "2026-12-22T11:23:38Z",
      3182
     ],
@@ -5690,9 +5686,13 @@
     [
      "2026-12-27T01:23:45Z",
      2624
+    ],
+    [
+     "2026-12-27T07:29:38Z",
+     2625
     ]
    ],
-   "slots": 2624,
+   "slots": 2625,
    "slots_before": 2618,
    "title": "Retail Trader"
   },
@@ -11538,10 +11538,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-12T10:57:08Z",
-     1898
-    ],
-    [
      "2026-12-12T14:24:20Z",
      1902
     ],
@@ -11616,9 +11612,13 @@
     [
      "2026-12-26T22:03:01Z",
      2417
+    ],
+    [
+     "2026-12-27T07:29:38Z",
+     2418
     ]
    ],
-   "slots": 2417,
+   "slots": 2418,
    "slots_before": 2410,
    "title": "Medical and HealthCare (Must own MacBook)"
   },
@@ -12548,10 +12548,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-06T02:43:54Z",
-     183
-    ],
-    [
      "2026-12-06T03:40:55Z",
      182
     ],
@@ -12626,9 +12622,13 @@
     [
      "2026-12-27T01:23:45Z",
      97
+    ],
+    [
+     "2026-12-27T07:29:38Z",
+     96
     ]
    ],
-   "slots": 97,
+   "slots": 96,
    "title": "Higher Education Experts"
   },
   "list_AAABog7vaaMr5nj4ulxCxpG4": {
@@ -12936,9 +12936,13 @@
     [
      "2026-12-27T01:23:45Z",
      217
+    ],
+    [
+     "2026-12-27T07:29:38Z",
+     216
     ]
    ],
-   "slots": 217,
+   "slots": 216,
    "title": "Insurance Experts"
   },
   "list_AAABohqRvG_8qkyx0blHU7zI": {
@@ -12991,9 +12995,13 @@
     [
      "2026-12-27T01:23:45Z",
      209
+    ],
+    [
+     "2026-12-27T07:29:38Z",
+     207
     ]
    ],
-   "slots": 209,
+   "slots": 207,
    "title": "Public Health Experts"
   },
   "list_AAABohqcDWwaXV8VM_tDTpZR": {
@@ -13079,9 +13087,13 @@
     [
      "2026-12-27T01:23:45Z",
      187
+    ],
+    [
+     "2026-12-27T07:29:38Z",
+     182
     ]
    ],
-   "slots": 187,
+   "slots": 182,
    "title": "Data Science Experts"
   },
   "list_AAABohqflCeyCfOx2dlG4JP0": {
@@ -13150,9 +13162,13 @@
     [
      "2026-12-27T01:23:45Z",
      219
+    ],
+    [
+     "2026-12-27T07:29:38Z",
+     217
     ]
    ],
-   "slots": 219,
+   "slots": 217,
    "title": "HR & Staffing Experts"
   },
   "list_AAABoi-m3Y5GOIkDvptDlaSc": {
@@ -14192,21 +14208,25 @@
     [
      "2026-12-27T01:23:45Z",
      216
+    ],
+    [
+     "2026-12-27T07:29:38Z",
+     214
     ]
    ],
-   "slots": 216,
+   "slots": 214,
    "title": "Litigation Experts"
   },
   "list_AAABomJQ4L0QF0ON48dNloRj": {
-   "active": true,
+   "active": false,
    "category": null,
-   "closed_at": null,
+   "closed_at": "2026-12-27T07:29:38Z",
    "commitment": "hourly",
    "first_seen": "2026-12-17T02:29:30Z",
    "id": "list_AAABomJQ4L0QF0ON48dNloRj",
    "location": "Remote",
    "low_alerted": true,
-   "misses": 1,
+   "misses": 2,
    "posted": "2026-12-10T23:36:37",
    "rate_freq": "hourly",
    "rate_max": 70.0,
