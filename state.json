@@ -5612,10 +5612,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-24T01:57:37Z",
-     2669
-    ],
-    [
      "2026-12-24T08:18:12Z",
      2611
     ],
@@ -5690,9 +5686,13 @@
     [
      "2026-12-29T03:19:43Z",
      4522
+    ],
+    [
+     "2026-12-29T11:20:11Z",
+     4504
     ]
    ],
-   "slots": 4522,
+   "slots": 4504,
    "slots_before": 4517,
    "title": "U.S. Retail Trader"
   },
@@ -10637,10 +10637,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-12T18:30:44Z",
-     617
-    ],
-    [
      "2026-12-12T19:52:44Z",
      615
     ],
@@ -10715,9 +10711,13 @@
     [
      "2026-12-29T03:19:43Z",
      360
+    ],
+    [
+     "2026-12-29T11:20:11Z",
+     361
     ]
    ],
-   "slots": 360,
+   "slots": 361,
    "slots_before": 613,
    "title": "Quant Trading & Market Analytics (Must own MacBook)"
   },
@@ -11243,10 +11243,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-12T19:52:44Z",
-     2416
-    ],
-    [
      "2026-12-12T20:51:37Z",
      2414
     ],
@@ -11321,9 +11317,13 @@
     [
      "2026-12-28T20:52:24Z",
      717
+    ],
+    [
+     "2026-12-29T11:20:11Z",
+     719
     ]
    ],
-   "slots": 717,
+   "slots": 719,
    "slots_before": 714,
    "title": "Recursive Self-Improvement (RSI — ML / RL Research Eng) (Must own MacBook)"
   },
@@ -11546,10 +11546,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-12T21:56:04Z",
-     1882
-    ],
-    [
      "2026-12-12T22:53:08Z",
      1884
     ],
@@ -11624,10 +11620,14 @@
     [
      "2026-12-29T03:19:43Z",
      2437
+    ],
+    [
+     "2026-12-29T11:20:11Z",
+     2443
     ]
    ],
-   "slots": 2437,
-   "slots_before": 2432,
+   "slots": 2443,
+   "slots_before": 2437,
    "title": "Medical and HealthCare (Must own MacBook)"
   },
   "list_AAABofcbjsKip_XMQKdBCreP": {
@@ -11849,10 +11849,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-12T17:39:29Z",
-     9704
-    ],
-    [
      "2026-12-12T18:30:44Z",
      9717
     ],
@@ -11927,10 +11923,14 @@
     [
      "2026-12-29T03:19:43Z",
      3349
+    ],
+    [
+     "2026-12-29T11:20:11Z",
+     3354
     ]
    ],
-   "slots": 3349,
-   "slots_before": 3346,
+   "slots": 3354,
+   "slots_before": 3349,
    "title": "Alignment & Enterprise SaaS Operations (Must own MacBook)"
   },
   "list_AAABofcbjzd6DwS3GRRA0bcA": {
@@ -11949,10 +11949,6 @@
    "rate_min": 40.0,
    "reopen_count": 2,
    "slot_hist": [
-    [
-     "2026-12-13T01:13:24Z",
-     3471
-    ],
     [
      "2026-12-13T06:51:24Z",
      3470
@@ -12028,9 +12024,13 @@
     [
      "2026-12-29T03:19:43Z",
      561
+    ],
+    [
+     "2026-12-29T11:20:11Z",
+     563
     ]
    ],
-   "slots": 561,
+   "slots": 563,
    "slots_before": 556,
    "title": "Cybersecurity & Reverse Engineering (Must own MacBook)"
   },
@@ -12152,10 +12152,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-12T02:34:29Z",
-     1652
-    ],
-    [
      "2026-12-12T04:04:32Z",
      1651
     ],
@@ -12230,10 +12226,14 @@
     [
      "2026-12-28T20:52:24Z",
      789
+    ],
+    [
+     "2026-12-29T11:20:11Z",
+     792
     ]
    ],
-   "slots": 789,
-   "slots_before": 786,
+   "slots": 792,
+   "slots_before": 789,
    "title": "Legal & Compliance (Must own MacBook)"
   },
   "list_AAABofcib7nDRu3y2XdFEZNw": {
@@ -12252,10 +12252,6 @@
    "rate_min": 40.0,
    "reopen_count": 1,
    "slot_hist": [
-    [
-     "2026-12-13T22:27:30Z",
-     9488
-    ],
     [
      "2026-12-14T10:06:45Z",
      9498
@@ -12331,9 +12327,13 @@
     [
      "2026-12-29T03:19:43Z",
      2445
+    ],
+    [
+     "2026-12-29T11:20:11Z",
+     2447
     ]
    ],
-   "slots": 2445,
+   "slots": 2447,
    "slots_before": 2440,
    "title": "Software Engineering (Brownfield Repos, CI/CD, Cloud & Infra) (Must own MacBook)"
   },
@@ -12353,10 +12353,6 @@
    "rate_min": 40.0,
    "reopen_count": 1,
    "slot_hist": [
-    [
-     "2026-12-12T05:29:49Z",
-     914
-    ],
     [
      "2026-12-12T06:53:17Z",
      915
@@ -12432,9 +12428,13 @@
     [
      "2026-12-29T03:19:43Z",
      560
+    ],
+    [
+     "2026-12-29T11:20:11Z",
+     561
     ]
    ],
-   "slots": 560,
+   "slots": 561,
    "slots_before": 555,
    "title": "Hardware Design (Mechanical CAD, CAE, BIM & PCB) (Must own MacBook)"
   },
@@ -12556,10 +12556,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-06T07:58:44Z",
-     179
-    ],
-    [
      "2026-12-10T23:03:50Z",
      121
     ],
@@ -12634,9 +12630,13 @@
     [
      "2026-12-29T03:19:43Z",
      89
+    ],
+    [
+     "2026-12-29T11:20:11Z",
+     88
     ]
    ],
-   "slots": 89,
+   "slots": 88,
    "title": "Higher Education Experts"
   },
   "list_AAABog7vaaMr5nj4ulxCxpG4": {
@@ -13023,9 +13023,13 @@
     [
      "2026-12-29T03:19:43Z",
      202
+    ],
+    [
+     "2026-12-29T11:20:11Z",
+     200
     ]
    ],
-   "slots": 202,
+   "slots": 200,
    "title": "Public Health Experts"
   },
   "list_AAABohqcDWwaXV8VM_tDTpZR": {
@@ -13044,10 +13048,6 @@
    "rate_min": 120.0,
    "reopen_count": 1,
    "slot_hist": [
-    [
-     "2026-12-04T23:59:15Z",
-     216
-    ],
     [
      "2026-12-05T01:08:09Z",
      215
@@ -13123,9 +13123,13 @@
     [
      "2026-12-29T03:19:43Z",
      172
+    ],
+    [
+     "2026-12-29T11:20:11Z",
+     171
     ]
    ],
-   "slots": 172,
+   "slots": 171,
    "title": "Data Science Experts"
   },
   "list_AAABohqflCeyCfOx2dlG4JP0": {
@@ -13202,9 +13206,13 @@
     [
      "2026-12-29T03:19:43Z",
      215
+    ],
+    [
+     "2026-12-29T11:20:11Z",
+     214
     ]
    ],
-   "slots": 215,
+   "slots": 214,
    "title": "HR & Staffing Experts"
   },
   "list_AAABoi-m3Y5GOIkDvptDlaSc": {
@@ -14104,7 +14112,7 @@
    "first_seen": "2026-12-17T02:29:30Z",
    "id": "list_AAABolIOBRxsjrbK1uFLzqXr",
    "location": "Remote",
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-12-07T19:49:40",
    "rate_freq": "hourly",
    "rate_max": 85.0,
@@ -15071,9 +15079,13 @@
     [
      "2026-12-29T03:19:43Z",
      154
+    ],
+    [
+     "2026-12-29T11:20:11Z",
+     153
     ]
    ],
-   "slots": 154,
+   "slots": 153,
    "title": "Legal Expert - Antitrust and Competition"
   },
   "list_AAABor46AYRjYpZRLsxDz6ly": {
@@ -15124,7 +15136,13 @@
    "rate_max": 130.0,
    "rate_min": 130.0,
    "reopen_count": 0,
-   "slots": 114,
+   "slot_hist": [
+    [
+     "2026-12-29T11:20:11Z",
+     113
+    ]
+   ],
+   "slots": 113,
    "title": "Legal Expert - White Collar and Government Enforcement"
   }
  }
