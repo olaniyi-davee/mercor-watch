@@ -5612,10 +5612,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-24T20:53:15Z",
-     2605
-    ],
-    [
      "2026-12-25T00:58:37Z",
      2606
     ],
@@ -5690,9 +5686,13 @@
     [
      "2026-12-30T00:03:48Z",
      4385
+    ],
+    [
+     "2026-12-30T06:01:57Z",
+     4372
     ]
    ],
-   "slots": 4385,
+   "slots": 4372,
    "slots_before": 4517,
    "title": "U.S. Retail Trader"
   },
@@ -10629,7 +10629,7 @@
    "id": "list_AAABofcbjQ5LWHBvliVGDo0S",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-20T03:59:00",
    "rate_freq": "hourly",
    "rate_max": 140.0,
@@ -10730,7 +10730,7 @@
    "id": "list_AAABofcbjXJZRlgupLdGTpgP",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-20T03:59:00",
    "rate_freq": "hourly",
    "rate_max": 140.0,
@@ -10831,7 +10831,7 @@
    "id": "list_AAABofcbjc-ERYffi41N_LGL",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-20T03:59:00",
    "rate_freq": "hourly",
    "rate_max": 140.0,
@@ -10932,7 +10932,7 @@
    "id": "list_AAABofcbjf0kkd8nl9lPk7_M",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-20T03:59:00",
    "rate_freq": "hourly",
    "rate_max": 140.0,
@@ -11033,7 +11033,7 @@
    "id": "list_AAABofcbjkdYncRWCDxIdJNr",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-20T03:59:00",
    "rate_freq": "hourly",
    "rate_max": 140.0,
@@ -11134,7 +11134,7 @@
    "id": "list_AAABofcbjm27drKp6eNLVJSx",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-20T03:59:00",
    "rate_freq": "hourly",
    "rate_max": 140.0,
@@ -11235,7 +11235,7 @@
    "id": "list_AAABofcbjmitKQUACNFDIrEv",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-20T03:59:00",
    "rate_freq": "hourly",
    "rate_max": 140.0,
@@ -11336,7 +11336,7 @@
    "id": "list_AAABofcbjnbKOW0Z6fBLnYxd",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-20T03:59:00",
    "rate_freq": "hourly",
    "rate_max": 140.0,
@@ -11437,7 +11437,7 @@
    "id": "list_AAABofcbjoSEjWGfDGRHbLrd",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-20T03:59:00",
    "rate_freq": "hourly",
    "rate_max": 140.0,
@@ -11538,7 +11538,7 @@
    "id": "list_AAABofcbjqcGs6bsQeZNdLm3",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-20T03:59:00",
    "rate_freq": "hourly",
    "rate_max": 140.0,
@@ -11639,7 +11639,7 @@
    "id": "list_AAABofcbjsKip_XMQKdBCreP",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-20T03:59:00",
    "rate_freq": "hourly",
    "rate_max": 140.0,
@@ -11841,7 +11841,7 @@
    "id": "list_AAABofcbjupzaGdCqQVJCZcf",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-20T03:59:00",
    "rate_freq": "hourly",
    "rate_max": 140.0,
@@ -11942,7 +11942,7 @@
    "id": "list_AAABofcbjzd6DwS3GRRA0bcA",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-20T03:59:00",
    "rate_freq": "hourly",
    "rate_max": 140.0,
@@ -12043,7 +12043,7 @@
    "id": "list_AAABofcbkDgiIuoxe1ZAyZq4",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-20T03:59:01",
    "rate_freq": "hourly",
    "rate_max": 140.0,
@@ -12144,7 +12144,7 @@
    "id": "list_AAABofcbkKL5wpXzfAtOAKXF",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-20T03:59:01",
    "rate_freq": "hourly",
    "rate_max": 140.0,
@@ -12245,7 +12245,7 @@
    "id": "list_AAABofcib7nDRu3y2XdFEZNw",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-20T04:06:31",
    "rate_freq": "hourly",
    "rate_max": 140.0,
@@ -12346,7 +12346,7 @@
    "id": "list_AAABofciengQ5SgzKihAqqm3",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-20T04:06:34",
    "rate_freq": "hourly",
    "rate_max": 140.0,
@@ -12447,7 +12447,7 @@
    "id": "list_AAABofcigrTn7JN3rd9MdKRV",
    "location": "Remote",
    "low_alerted": false,
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-20T04:06:36",
    "rate_freq": "hourly",
    "rate_max": 140.0,
@@ -12980,9 +12980,13 @@
     [
      "2026-12-29T03:19:43Z",
      215
+    ],
+    [
+     "2026-12-30T06:01:57Z",
+     213
     ]
    ],
-   "slots": 215,
+   "slots": 213,
    "title": "Investment Banking Experts"
   },
   "list_AAABohqXyXHCp5ToCf9Mu5Iv": {
@@ -13027,9 +13031,13 @@
     [
      "2026-12-29T11:20:11Z",
      200
+    ],
+    [
+     "2026-12-30T06:01:57Z",
+     199
     ]
    ],
-   "slots": 200,
+   "slots": 199,
    "title": "Public Health Experts"
   },
   "list_AAABohqcDWwaXV8VM_tDTpZR": {
@@ -13048,10 +13056,6 @@
    "rate_min": 120.0,
    "reopen_count": 1,
    "slot_hist": [
-    [
-     "2026-12-05T07:45:52Z",
-     214
-    ],
     [
      "2026-12-05T08:37:46Z",
      213
@@ -13127,9 +13131,13 @@
     [
      "2026-12-29T18:56:31Z",
      169
+    ],
+    [
+     "2026-12-30T06:01:57Z",
+     167
     ]
    ],
-   "slots": 169,
+   "slots": 167,
    "title": "Data Science Experts"
   },
   "list_AAABohqflCeyCfOx2dlG4JP0": {
@@ -13214,9 +13222,13 @@
     [
      "2026-12-29T18:56:31Z",
      213
+    ],
+    [
+     "2026-12-30T06:01:57Z",
+     211
     ]
    ],
-   "slots": 213,
+   "slots": 211,
    "title": "HR & Staffing Experts"
   },
   "list_AAABoi-m3Y5GOIkDvptDlaSc": {
@@ -14280,9 +14292,13 @@
     [
      "2026-12-29T03:19:43Z",
      209
+    ],
+    [
+     "2026-12-30T06:01:57Z",
+     208
     ]
    ],
-   "slots": 209,
+   "slots": 208,
    "title": "Litigation Experts"
   },
   "list_AAABomJQ4L0QF0ON48dNloRj": {
@@ -14533,10 +14549,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-12-18T15:17:43Z",
-     95
-    ],
-    [
      "2026-12-19T23:35:33Z",
      94
     ],
@@ -14611,9 +14623,13 @@
     [
      "2026-12-30T00:03:48Z",
      22
+    ],
+    [
+     "2026-12-30T06:01:57Z",
+     21
     ]
    ],
-   "slots": 22,
+   "slots": 21,
    "title": "Sleep Annotator"
   },
   "list_AAABomLwFrz2T7Zz35JM4oQz": {
