@@ -5612,10 +5612,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-25T14:59:34Z",
-     2608
-    ],
-    [
      "2026-12-25T20:27:03Z",
      2609
     ],
@@ -5690,10 +5686,14 @@
     [
      "2026-12-30T14:05:26Z",
      4363
+    ],
+    [
+     "2026-12-30T20:41:28Z",
+     4402
     ]
    ],
-   "slots": 4363,
-   "slots_before": 4517,
+   "slots": 4402,
+   "slots_before": 4363,
    "title": "U.S. Retail Trader"
   },
   "list_AAABoWtv330pzH8496dGyKTt": {
@@ -12556,10 +12556,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-11T10:26:54Z",
-     116
-    ],
-    [
      "2026-12-11T14:57:37Z",
      115
     ],
@@ -12634,9 +12630,13 @@
     [
      "2026-12-30T14:05:26Z",
      83
+    ],
+    [
+     "2026-12-30T20:41:28Z",
+     79
     ]
    ],
-   "slots": 83,
+   "slots": 79,
    "title": "Higher Education Experts"
   },
   "list_AAABog7vaaMr5nj4ulxCxpG4": {
@@ -12956,9 +12956,13 @@
     [
      "2026-12-30T14:05:26Z",
      211
+    ],
+    [
+     "2026-12-30T20:41:28Z",
+     209
     ]
    ],
-   "slots": 211,
+   "slots": 209,
    "title": "Insurance Experts"
   },
   "list_AAABohqRvG_8qkyx0blHU7zI": {
@@ -13039,9 +13043,13 @@
     [
      "2026-12-30T06:01:57Z",
      199
+    ],
+    [
+     "2026-12-30T20:41:28Z",
+     198
     ]
    ],
-   "slots": 199,
+   "slots": 198,
    "title": "Public Health Experts"
   },
   "list_AAABohqcDWwaXV8VM_tDTpZR": {
@@ -13060,10 +13068,6 @@
    "rate_min": 120.0,
    "reopen_count": 1,
    "slot_hist": [
-    [
-     "2026-12-05T09:31:41Z",
-     212
-    ],
     [
      "2026-12-05T15:53:30Z",
      211
@@ -13139,9 +13143,13 @@
     [
      "2026-12-30T14:05:26Z",
      165
+    ],
+    [
+     "2026-12-30T20:41:28Z",
+     163
     ]
    ],
-   "slots": 165,
+   "slots": 163,
    "title": "Data Science Experts"
   },
   "list_AAABohqflCeyCfOx2dlG4JP0": {
@@ -13191,9 +13199,13 @@
     [
      "2026-12-30T14:05:26Z",
      205
+    ],
+    [
+     "2026-12-30T20:41:28Z",
+     204
     ]
    ],
-   "slots": 205,
+   "slots": 204,
    "title": "Chemical Engineering Experts"
   },
   "list_AAABohql8UZlhtNdgRhBuI4Z": {
@@ -13238,9 +13250,13 @@
     [
      "2026-12-30T14:05:26Z",
      209
+    ],
+    [
+     "2026-12-30T20:41:28Z",
+     208
     ]
    ],
-   "slots": 209,
+   "slots": 208,
    "title": "HR & Staffing Experts"
   },
   "list_AAABoi-m3Y5GOIkDvptDlaSc": {
@@ -14312,9 +14328,13 @@
     [
      "2026-12-30T14:05:26Z",
      205
+    ],
+    [
+     "2026-12-30T20:41:28Z",
+     203
     ]
    ],
-   "slots": 205,
+   "slots": 203,
    "title": "Litigation Experts"
   },
   "list_AAABomJQ4L0QF0ON48dNloRj": {
@@ -15131,9 +15151,13 @@
     [
      "2026-12-30T00:03:48Z",
      150
+    ],
+    [
+     "2026-12-30T20:41:28Z",
+     148
     ]
    ],
-   "slots": 150,
+   "slots": 148,
    "title": "Legal Expert - Antitrust and Competition"
   },
   "list_AAABor46AYRjYpZRLsxDz6ly": {
