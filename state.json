@@ -5612,10 +5612,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-26T13:32:42Z",
-     2622
-    ],
-    [
      "2026-12-26T22:03:01Z",
      2623
     ],
@@ -5690,10 +5686,14 @@
     [
      "2026-12-31T16:27:15Z",
      4566
+    ],
+    [
+     "2026-12-31T22:01:37Z",
+     4581
     ]
    ],
-   "slots": 4566,
-   "slots_before": 4396,
+   "slots": 4581,
+   "slots_before": 4566,
    "title": "U.S. Retail Trader"
   },
   "list_AAABoWtv330pzH8496dGyKTt": {
@@ -12556,10 +12556,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-12T02:34:29Z",
-     113
-    ],
-    [
      "2026-12-12T06:53:17Z",
      112
     ],
@@ -12634,9 +12630,13 @@
     [
      "2026-12-31T16:27:15Z",
      78
+    ],
+    [
+     "2026-12-31T22:01:37Z",
+     77
     ]
    ],
-   "slots": 78,
+   "slots": 77,
    "title": "Higher Education Experts"
   },
   "list_AAABog7vaaMr5nj4ulxCxpG4": {
@@ -12964,9 +12964,13 @@
     [
      "2026-12-31T01:21:11Z",
      208
+    ],
+    [
+     "2026-12-31T22:01:37Z",
+     207
     ]
    ],
-   "slots": 208,
+   "slots": 207,
    "title": "Insurance Experts"
   },
   "list_AAABohqRvG_8qkyx0blHU7zI": {
@@ -15248,9 +15252,13 @@
     [
      "2026-12-31T16:27:15Z",
      102
+    ],
+    [
+     "2026-12-31T22:01:37Z",
+     101
     ]
    ],
-   "slots": 102,
+   "slots": 101,
    "title": "Legal Expert - White Collar and Government Enforcement"
   },
   "list_AAABosmwihmVv3RO5FBBq4OD": {
