@@ -5612,10 +5612,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-26T00:23:14Z",
-     2611
-    ],
-    [
      "2026-12-26T06:22:19Z",
      2618
     ],
@@ -5690,10 +5686,14 @@
     [
      "2026-12-31T01:21:11Z",
      4393
+    ],
+    [
+     "2026-12-31T08:11:16Z",
+     4396
     ]
    ],
-   "slots": 4393,
-   "slots_before": 4363,
+   "slots": 4396,
+   "slots_before": 4393,
    "title": "U.S. Retail Trader"
   },
   "list_AAABoWtv330pzH8496dGyKTt": {
@@ -13077,10 +13077,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-05T15:53:30Z",
-     211
-    ],
-    [
      "2026-12-05T17:27:59Z",
      210
     ],
@@ -13155,9 +13151,13 @@
     [
      "2026-12-30T20:41:28Z",
      163
+    ],
+    [
+     "2026-12-31T08:11:16Z",
+     162
     ]
    ],
-   "slots": 163,
+   "slots": 162,
    "title": "Data Science Experts"
   },
   "list_AAABohqflCeyCfOx2dlG4JP0": {
@@ -15236,10 +15236,31 @@
     [
      "2026-12-31T01:21:11Z",
      105
+    ],
+    [
+     "2026-12-31T08:11:16Z",
+     103
     ]
    ],
-   "slots": 105,
+   "slots": 103,
    "title": "Legal Expert - White Collar and Government Enforcement"
+  },
+  "list_AAABosmwihmVv3RO5FBBq4OD": {
+   "active": true,
+   "category": null,
+   "closed_at": null,
+   "commitment": "part-time",
+   "first_seen": "2026-12-31T08:11:16Z",
+   "id": "list_AAABosmwihmVv3RO5FBBq4OD",
+   "location": "Remote (United States, United Kingdom, Canada, Australia, New Zealand)",
+   "misses": 0,
+   "posted": "2026-12-31T01:22:00",
+   "rate_freq": "hourly",
+   "rate_max": 150.0,
+   "rate_min": 100.0,
+   "reopen_count": 0,
+   "slots": 393,
+   "title": "Web & Visual Design Expert"
   }
  }
 }
