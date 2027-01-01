@@ -5612,10 +5612,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-26T22:03:01Z",
-     2623
-    ],
-    [
      "2026-12-27T01:23:45Z",
      2624
     ],
@@ -5690,9 +5686,13 @@
     [
      "2026-12-31T22:01:37Z",
      4581
+    ],
+    [
+     "2027-01-01T02:39:40Z",
+     4577
     ]
    ],
-   "slots": 4581,
+   "slots": 4577,
    "slots_before": 4566,
    "title": "U.S. Retail Trader"
   },
@@ -15256,9 +15256,13 @@
     [
      "2026-12-31T22:01:37Z",
      101
+    ],
+    [
+     "2027-01-01T02:39:40Z",
+     100
     ]
    ],
-   "slots": 101,
+   "slots": 100,
    "title": "Legal Expert - White Collar and Government Enforcement"
   },
   "list_AAABosmwihmVv3RO5FBBq4OD": {
