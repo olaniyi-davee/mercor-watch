@@ -323,10 +323,6 @@
    "reopen_count": 0,
    "slot_hist": [
     [
-     "2026-11-25T22:24:01Z",
-     7912
-    ],
-    [
      "2026-11-27T08:09:59Z",
      7913
     ],
@@ -401,9 +397,13 @@
     [
      "2026-12-30T14:05:26Z",
      7933
+    ],
+    [
+     "2027-01-02T10:53:05Z",
+     7934
     ]
    ],
-   "slots": 7933,
+   "slots": 7934,
    "slots_before": 7914,
    "title": "Stanford Youth Study — US Parents & Kids (Age 9–13)"
   },
@@ -5612,10 +5612,6 @@
    "reopen_count": 1,
    "slot_hist": [
     [
-     "2026-12-27T22:53:46Z",
-     2634
-    ],
-    [
      "2026-12-28T02:32:55Z",
      2636
     ],
@@ -5690,9 +5686,13 @@
     [
      "2027-01-02T03:42:39Z",
      4619
+    ],
+    [
+     "2027-01-02T10:53:05Z",
+     4621
     ]
    ],
-   "slots": 4619,
+   "slots": 4621,
    "slots_before": 4577,
    "title": "U.S. Retail Trader"
   },
@@ -12764,7 +12764,7 @@
    "first_seen": "2026-11-25T20:27:54Z",
    "id": "list_AAABohP5Jqaj1-rfqpJFXrRD",
    "location": "United States",
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-25T18:30:25",
    "rate_freq": "hourly",
    "rate_max": 110.0,
@@ -12781,7 +12781,7 @@
    "first_seen": "2026-11-25T20:27:54Z",
    "id": "list_AAABohP5LZ6aNkRjkl1FMIMu",
    "location": "United States",
-   "misses": 0,
+   "misses": 1,
    "posted": "2026-11-25T18:30:26",
    "rate_freq": "hourly",
    "rate_max": 110.0,
@@ -15179,9 +15179,13 @@
     [
      "2027-01-01T23:43:55Z",
      146
+    ],
+    [
+     "2027-01-02T10:53:05Z",
+     145
     ]
    ],
-   "slots": 146,
+   "slots": 145,
    "title": "Legal Expert - Antitrust and Competition"
   },
   "list_AAABor46AYRjYpZRLsxDz6ly": {
